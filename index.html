@@ -59,6 +59,13 @@ section{padding:72px 0}
 .ticks{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px;color:#cfcfcf}
 .ticks span::before{content:"✓ ";color:var(--yellow);font-weight:800}
 .ring-wrap{position:relative;max-width:340px;margin:0 auto;width:100%}
+.hero-photo{position:relative;max-width:420px;width:100%;margin:0 auto}
+.hero-photo .photo{background:#1a1a1a;border-radius:26px}
+.badge{position:absolute;right:-14px;bottom:-22px;width:150px;background:#0a0a0a;border-radius:50%;padding:6px;box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.badge .ring-mid b{font-size:36px}
+.badge .ring-mid span{font-size:10.5px;margin-top:2px}
+.badge .ring-mid small{font-size:9.5px}
+
 .ring-wrap svg{width:100%;height:auto;display:block}
 .ring-mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .ring-mid b{font-size:clamp(56px,12vw,78px);font-weight:800;line-height:1}
@@ -77,8 +84,8 @@ section{padding:72px 0}
 .cards.three .card{border-top:4px solid var(--red)}
 
 /* story */
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .photo.main{aspect-ratio:4/5}
 .photo{border-radius:22px;overflow:hidden;background:#e9e6e0;position:relative;aspect-ratio:4/5}
 .photo img{width:100%;height:100%;object-fit:cover}
@@ -193,7 +200,8 @@ footer p{max-width:640px;margin:10px auto 0}
 
 @media (max-width:860px){
   .hero-grid,.story-grid{grid-template-columns:1fr}
-  .hero-grid .ring-wrap{order:-1;max-width:260px}
+  .hero-photo{margin-top:8px;max-width:360px}
+  .badge{right:-6px;width:128px}
   .cards,.cards.three{grid-template-columns:1fr 1fr}
   .results{grid-template-columns:1fr 1fr}
   section{padding:56px 0}
@@ -232,9 +240,10 @@ function smartImg(img){
         <div style="margin-top:28px"><button class="btn" onclick="openQuiz()">Start my free check →</button></div>
         <div class="ticks"><span>Free</span><span>About 2 minutes</span><span>Instant results</span></div>
       </div>
-      <div class="ring-wrap" aria-hidden="true">
-        <svg viewBox="0 0 240 240" id="heroRing"></svg>
-        <div class="ring-mid"><b>64</b><span>Fat-Loss Score</span><small>sample</small></div>
+      <div class="hero-photo">
+        <div class="photo main"><img class="smart" data-img="coach" data-dirs="img/,," alt="Coach Erica" data-ph="Your main photo<br>coach.jpg"></div>
+        <div class="badge" aria-hidden="true"><div class="ring-wrap"><svg viewBox="0 0 240 240" id="heroRing"></svg>
+          <div class="ring-mid"><b>64</b><span>Fat-Loss Score</span><small>sample</small></div></div></div>
       </div>
     </div>
     <div class="chips" id="chips"></div>
@@ -263,7 +272,6 @@ function smartImg(img){
 <section>
   <div class="wrap story-grid">
     <div>
-      <div class="photo main"><img class="smart" data-img="coach" alt="Coach Erica" data-ph="Your main photo<br>coach.jpg"></div>
       <div class="ba">
         <div class="photo"><img class="smart" data-img="me-before" alt="Before" data-ph="Before photo<br>me-before.jpg"><div class="tag">BEFORE</div></div>
         <div class="photo"><img class="smart" data-img="me-after" alt="After" data-ph="After photo<br>me-after.jpg"><div class="tag r">AFTER</div></div>
@@ -352,7 +360,7 @@ const CONFIG = {
   storyTitle: "Hi, I'm Coach Erica",
   story: [
     "<b style='color:#111'>In school I was the heaviest girl on the rock climbing team.</b> It messed with my confidence more than I let anyone see.",
-    "Eleven years ago I walked into a Fitclub as a member. No plan, just tired of feeling that way. I lost my first 5kg, then kept going, became a junior coach, and eventually co-founded the club.",
+    "Eleven years ago I walked into Hoseh Fitclub as a member. No plan, just tired of feeling that way. I lost my first 5kg, then kept going, became a junior coach, and eventually co-founded the club.",
     "<div class='quote'>You don't need a crash diet or 2-hour gym sessions. You need the right structure.</div>",
     "Today I compete in streetlifting and have coached 100+ busy working women who'd tried everything and thought it was too late. It wasn't."
   ],
