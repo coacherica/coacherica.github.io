@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Can't I Lose the Weight? | WeDo Transformation</title>
+<meta name="description" content="Tried everything and the weight still won't move? Take the free 2-minute quiz and find out which of your 4 fat-loss pillars is holding you back.">
+<meta property="og:title" content="Why can't I lose the weight? Take the free 2-minute quiz">
+<meta property="og:description" content="16 quick taps. Get your Fat-Loss Score across 4 pillars and find out what to fix first.">
+<meta property="og:image" content="img/coach.jpg">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0a0a; --dark2:#161616; --red:#e3121b; --yellow:#ffd21f;
+  --ink:#111; --ink2:#5b5b5b; --light:#f6f5f2; --white:#fff; --line:#e7e4de;
+  --good:#1f9d6b; --mid:#f2b600; --bad:#e3121b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;background:var(--light);color:var(--ink);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.015em}
+h2{font-size:clamp(28px,5vw,42px);margin:10px 0 14px}
+.eyebrow{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--red)}
+.dark .eyebrow{color:var(--yellow)}
+.lead{font-size:17px;color:var(--ink2);max-width:640px}
+.red{color:var(--red)} .yel{color:var(--yellow)}
+.center{text-align:center} .center .lead{margin:0 auto}
+section{padding:72px 0}
+.dark{background:var(--black);color:#fff}
+.dark .lead{color:#cfcfcf}
+.white{background:var(--white)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:17px 32px;font:700 17px Poppins,sans-serif;cursor:pointer;text-decoration:none;box-shadow:0 12px 30px -12px rgba(227,18,27,.75);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.btn.wa{background:#25d366;color:#05310f;box-shadow:none}
+.btn.block{width:100%}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+
+/* promo */
+.promo{background:var(--yellow);color:#000;font-weight:700;font-size:14px;text-align:center;padding:10px 16px}
+.promo a{text-decoration:underline}
+
+/* hero */
+.hero{padding:0 0 64px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0 28px}
+.brand{font-weight:900;font-size:19px;letter-spacing:.01em}
+.brand span{color:var(--red)}
+.nav a{font-size:14px;font-weight:600;text-decoration:none;color:#bbb}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.pill{display:inline-block;border:1.5px solid #3a3a3a;border-radius:999px;padding:7px 16px;font-size:14px;font-weight:600;color:var(--yellow)}
+.hero h1{font-size:clamp(36px,6.4vw,62px);margin:18px 0 16px}
+.ticks{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:15px;color:#cfcfcf}
+.ticks span::before{content:"✓ ";color:var(--yellow);font-weight:800}
+.ring-wrap{position:relative;max-width:340px;margin:0 auto;width:100%}
+.hero-photo{position:relative;max-width:420px;width:100%;margin:0 auto}
+.hero-photo .photo{background:#1a1a1a;border-radius:26px}
+.badge{position:absolute;right:-14px;bottom:-22px;width:150px;background:#0a0a0a;border-radius:50%;padding:6px;box-shadow:0 12px 30px -10px rgba(0,0,0,.6)}
+.badge .ring-mid b{font-size:36px}
+.badge .ring-mid span{font-size:10.5px;margin-top:2px}
+.badge .ring-mid small{font-size:9.5px}
+
+.ring-wrap svg{width:100%;height:auto;display:block}
+.ring-mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.ring-mid b{font-size:clamp(56px,12vw,78px);font-weight:800;line-height:1}
+.ring-mid span{font-size:14px;color:#cfcfcf;margin-top:6px}
+.ring-mid small{font-size:12px;color:#777}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{border:1.5px solid #2f2f2f;background:var(--dark2);border-radius:14px;padding:10px 16px;font-size:15px;font-weight:500;color:#e8e8e8}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px;text-align:left}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card .ic{font-size:28px}
+.card h3{font-size:18px;margin:8px 0 6px}
+.card p{font-size:14.5px;color:var(--ink2)}
+.cards.three{grid-template-columns:repeat(3,1fr)}
+.cards.three .card{border-top:4px solid var(--red)}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.photo.main{aspect-ratio:4/5}
+.photo{border-radius:22px;overflow:hidden;background:#e9e6e0;position:relative;aspect-ratio:4/5}
+.photo img{width:100%;height:100%;object-fit:cover}
+.ba .photo{aspect-ratio:3/4}
+.tag{position:absolute;left:12px;bottom:12px;background:var(--black);color:#fff;font-weight:700;font-size:13px;letter-spacing:.08em;padding:6px 12px;border-radius:10px}
+.tag.r{background:var(--red)}
+.ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#999;font-size:14px;border:2px dashed #ccc;border-radius:inherit}
+.dark .ph{border-color:#333;color:#777}
+.story p{color:var(--ink2);margin-bottom:14px}
+.quote{border-left:5px solid var(--red);padding:4px 0 4px 18px;margin:18px 0;font-size:clamp(20px,3.4vw,26px);font-weight:800;line-height:1.25;color:var(--ink)}
+
+/* results */
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.results .photo{border-radius:16px;background:#fff;border:1px solid var(--line)}
+.results .photo img{object-fit:contain}
+.results .hidden{display:none}
+.note{font-size:13px;color:#888;margin-top:14px}
+
+/* faq */
+.faq{max-width:740px;margin:26px auto 0;text-align:left}
+details{border-bottom:1px solid var(--line);padding:20px 4px}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-size:24px;line-height:1;font-weight:700}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink2);margin-top:10px;font-size:15.5px}
+
+footer{background:var(--black);color:#8a8a8a;text-align:center;font-size:13.5px;padding:40px 0 56px}
+footer .soc{display:flex;gap:20px;justify-content:center;margin-bottom:16px}
+footer .soc a{color:#fff;font-weight:600;text-decoration:none;font-size:15px}
+footer p{max-width:640px;margin:10px auto 0}
+
+/* ================= QUIZ ================= */
+#quiz{position:fixed;inset:0;background:var(--light);z-index:50;display:none;overflow-y:auto}
+#quiz.open{display:block}
+.qtop{position:sticky;top:0;background:var(--light);padding:14px 20px 12px;z-index:3;border-bottom:1px solid var(--line)}
+.qtop-in{max-width:620px;margin:0 auto}
+.qrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.qbtn{background:none;border:0;color:var(--ink2);font:600 15px Poppins;cursor:pointer;padding:4px 0}
+.bar{height:7px;background:#e8e4dc;border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),#ff6a3d);width:0;transition:width .35s}
+.qmeta{display:flex;justify-content:space-between;font-size:13.5px;color:var(--ink2);margin-top:8px}
+.qbody{max-width:620px;margin:0 auto;padding:26px 20px 80px}
+.qsec{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.qbody h2{font-size:clamp(24px,5vw,32px);margin:8px 0 6px}
+.qhelp{color:var(--ink2);font-size:15.5px;margin-bottom:20px}
+.banner{display:inline-block;background:#fff3c4;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14.5px;margin-bottom:16px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;background:#fff;color:var(--ink);border:1.5px solid var(--line);border-radius:16px;padding:17px 18px;margin-bottom:10px;font:600 16px Poppins;cursor:pointer;transition:border-color .15s,background .15s}
+.opt .k{flex:none;width:32px;height:32px;border:1.5px solid var(--line);border-radius:9px;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:14px;color:var(--ink2)}
+.opt.sel{border-color:var(--red);background:#fff1f1}
+.opt.sel .k{background:var(--red);border-color:var(--red);color:#fff}
+@media (hover:hover){.opt:hover{border-color:#bbb}.opt.sel:hover{border-color:var(--red)}}
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.scale .opt{justify-content:center;padding:16px 0;font-size:18px;margin:0}
+.scale-l{display:flex;justify-content:space-between;font-size:13.5px;color:var(--ink2);margin-top:10px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);background:var(--black);color:#fff;padding:13px 22px;border-radius:14px;font-size:15px;font-weight:500;opacity:0;transition:.3s;z-index:60;max-width:88vw;text-align:center;pointer-events:none}
+.toast b{color:var(--yellow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* analysing */
+.steps{margin:26px 0}
+.step{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px;font-weight:500;color:#aaa;transition:color .3s}
+.step .dot{flex:none;width:28px;height:28px;border-radius:50%;background:#eee;display:flex;align-items:center;justify-content:center;font-size:14px;color:#fff}
+.step.on{color:var(--ink)}
+.step.on .dot{border:3px solid #eee;border-top-color:var(--red);background:none;animation:spin .8s linear infinite}
+.step.done{color:var(--ink)}
+.step.done .dot{background:var(--red);animation:none;border:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* result */
+.rcard{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 22px;text-align:center}
+.score-ring{width:170px;height:170px;margin:0 auto 6px;position:relative}
+.score-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.score-ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:800}
+.status{display:inline-block;background:#fff1f1;color:var(--red);font-weight:700;border-radius:999px;padding:6px 16px;font-size:15px;margin-top:6px}
+.weak{border:2px solid var(--red);border-radius:18px;padding:18px;margin:22px 0 6px}
+.weak small{display:block;color:var(--ink2);font-size:14px}
+.weak b{font-size:24px;font-weight:800;color:var(--red)}
+.locked{position:relative;margin-top:16px;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-align:left}
+.locked .inner{padding:20px;filter:blur(7px);pointer-events:none;user-select:none}
+.locked .over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;background:rgba(255,255,255,.55)}
+.locked .over b{font-size:19px;font-weight:800}
+.locked .over span{color:var(--ink2);font-size:14.5px;margin-top:4px;max-width:320px}
+.score{margin-bottom:14px}
+.score-top{display:flex;justify-content:space-between;font-weight:600;font-size:15px;margin-bottom:6px}
+.score-bar{height:12px;background:#eee;border-radius:9px;overflow:hidden}
+.score-bar i{display:block;height:100%;border-radius:9px;width:0;transition:width .9s}
+.form{text-align:left;margin-top:22px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+.field input,.field select{width:100%;padding:15px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--light);color:var(--ink);font:500 16px Poppins}
+.field input:focus,.field select:focus{outline:none;border-color:var(--red);background:#fff}
+.phone{display:grid;grid-template-columns:118px 1fr;gap:10px}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:var(--ink2);margin:6px 0 16px;cursor:pointer}
+.consent input{flex:none;width:22px;height:22px;margin-top:2px;accent-color:var(--red)}
+.err{color:var(--red);font-size:14px;margin:-4px 0 12px;display:none}
+.privacy{font-size:13px;color:#888;margin-top:16px;text-align:center;border-top:1px solid var(--line);padding-top:14px}
+.rhead{text-align:left;margin-top:22px}
+.rhead h3{font-size:22px;margin-bottom:8px}
+.rhead p{color:var(--ink2)}
+.tips{background:var(--light);border-radius:18px;padding:20px;margin:22px 0;text-align:left}
+.tips h3{font-size:18px;margin-bottom:10px}
+.tips li{margin:0 0 10px 20px;color:#333}
+.offer{background:var(--black);color:#fff;border-radius:22px;padding:24px 22px;margin-top:22px;text-align:left}
+.offer .eyebrow{color:var(--yellow)}
+.offer h3{font-size:22px;margin:6px 0 8px}
+.offer p{color:#cfcfcf;margin-bottom:16px}
+.offer .btns{display:flex;flex-direction:column;gap:10px}
+#calendly{min-width:280px;height:700px;margin-top:16px;border-radius:14px;overflow:hidden;display:none;background:#fff}
+.done{text-align:center;padding:24px 0 0}
+.done h3{color:var(--yellow);font-size:24px}
+
+@media (max-width:860px){
+  .hero-grid,.story-grid{grid-template-columns:1fr}
+  .hero-photo{margin-top:8px;max-width:360px}
+  .badge{right:-6px;width:128px}
+  .cards,.cards.three{grid-template-columns:1fr 1fr}
+  .results{grid-template-columns:1fr 1fr}
+  section{padding:56px 0}
+}
+@media (max-width:520px){
+  .cards,.cards.three{grid-template-columns:1fr}
+  .chip{font-size:14px;padding:9px 13px}
+}
+
+/* language switch */
+.lang{display:inline-flex;border:1.5px solid #3a3a3a;border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#bbb;font:600 13.5px Poppins,"PingFang SC","Microsoft YaHei",sans-serif;padding:7px 12px;cursor:pointer}
+.lang button.on{background:var(--red);color:#fff}
+.nav-r{display:flex;align-items:center;gap:16px}
+.brand,.lang button,.nav-r a{white-space:nowrap}
+@media (max-width:520px){.nav-r a{display:none}.brand{font-size:16px}.lang button{padding:6px 10px;font-size:13px}}
+.qtop .lang,.qlang{border-color:var(--line)!important}
+.qtop .lang button,.qlang button{color:var(--ink2);padding:5px 10px;font-size:12.5px}
+.qtop .lang button.on,.qlang button.on{color:#fff}
+.qmid{display:flex;align-items:center;gap:10px}
+:lang(zh) h1,:lang(zh) h2,:lang(zh) h3{letter-spacing:0;line-height:1.25}
+</style>
+<script>
+function phOf(img,label){var d=document.createElement("div");d.className="ph";d.innerHTML=label;img.replaceWith(d);}
+/* Finds a photo whatever its ending (.jpg .jpeg .png .jpg.jpeg ...) and whether it's in img/ or the top level. */
+var IMG_EXT=[".jpg",".jpeg",".png",".webp",".jpg.jpeg",".JPG",".JPEG",".PNG",".jpeg.jpg",".png.png"];
+function smartImg(img){
+  var base=img.getAttribute("data-img"), dirs=(img.getAttribute("data-dirs")||"img/,").split(","), c=[];
+  dirs.forEach(function(d){IMG_EXT.forEach(function(e){c.push(d+base+e);});});
+  var i=0;
+  img.onerror=function(){ i++; if(i<c.length){img.src=c[i];} else { var ph=img.getAttribute("data-ph"); if(ph) phOf(img,ph); else if(img.parentNode) img.parentNode.remove(); } };
+  img.src=c[0];
+}
+</script>
+</head>
+<body>
+
+<!-- ================= LANDING PAGE ================= -->
+<div id="promo" class="promo" style="display:none"></div>
+
+<header class="dark hero">
+  <div class="wrap">
+    <nav class="nav">
+      <div class="brand" id="brand"></div>
+      <div class="nav-r"><a href="#faq" data-t="faq_nav"></a><div class="lang" id="lang1"></div></div>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <span class="pill" data-t="pill"></span>
+        <h1 data-h="h1"></h1>
+        <p class="lead" data-t="lead"></p>
+        <div style="margin-top:28px"><button class="btn" onclick="openQuiz()" data-t="cta"></button></div>
+        <div class="ticks"><span data-t="tick1"></span><span data-t="tick2"></span><span data-t="tick3"></span></div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo main"><img class="smart" data-img="coach" data-dirs="img/,,img/results/" alt="Coach Erica" data-ph="Your main photo<br>coach.jpg"></div>
+        <div class="badge" aria-hidden="true"><div class="ring-wrap"><svg viewBox="0 0 240 240" id="heroRing"></svg>
+          <div class="ring-mid"><b>64</b><span data-t="ring"></span><small data-t="sample"></small></div></div></div>
+      </div>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</header>
+
+<section class="center">
+  <div class="wrap">
+    <div class="eyebrow" data-t="why_eyebrow"></div>
+    <h2 data-t="why_h2"></h2>
+    <p class="lead" data-t="why_lead"></p>
+    <div class="cards" id="pillars"></div>
+  </div>
+</section>
+
+<section class="white center">
+  <div class="wrap">
+    <div class="cards three">
+      <div class="card"><h3 data-t="b1h"></h3><p data-t="b1p"></p></div>
+      <div class="card"><h3 data-t="b2h"></h3><p data-t="b2p"></p></div>
+      <div class="card"><h3 data-t="b3h"></h3><p data-t="b3p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap story-grid">
+    <div>
+      <div class="ba">
+        <div class="photo"><img class="smart" data-img="me-before" data-dirs="img/,,img/results/" alt="Before" data-ph="Before photo<br>me-before.jpg"><div class="tag" data-t="before"></div></div>
+        <div class="photo"><img class="smart" data-img="me-after" data-dirs="img/,,img/results/" alt="After" data-ph="After photo<br>me-after.jpg"><div class="tag r" data-t="after"></div></div>
+      </div>
+    </div>
+    <div class="story">
+      <div class="eyebrow" data-t="story_eyebrow"></div>
+      <h2 id="storyTitle"></h2>
+      <div id="story"></div>
+    </div>
+  </div>
+</section>
+
+<section class="white center" id="resultsSec">
+  <div class="wrap">
+    <div class="eyebrow" data-t="results_eyebrow"></div>
+    <h2 data-h="results_h2"></h2>
+    <div class="results" id="results"></div>
+    <div id="moreWrap" style="margin-top:24px"><button class="btn ghost" id="moreBtn" onclick="showMore()"></button></div>
+    <p class="note" id="resultsNote"></p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap center">
+    <div class="eyebrow" data-t="faq_eyebrow"></div>
+    <h2 data-t="faq_h2"></h2>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<section class="dark center">
+  <div class="wrap">
+    <h2 data-h="final_h2"></h2>
+    <p class="lead" data-t="final_lead"></p>
+    <div style="margin-top:26px"><button class="btn" onclick="openQuiz()" data-t="cta"></button></div>
+  </div>
+</section>
+
+<footer>
+  <div class="soc" id="socials"></div>
+  <div id="foot"></div>
+  <p data-t="disclaimer"></p>
+</footer>
+
+<!-- ================= QUIZ ================= -->
+<div id="quiz">
+  <div class="qtop" id="qtop">
+    <div class="qtop-in">
+      <div class="qrow">
+        <button class="qbtn" id="backBtn" onclick="back()" data-t="back"></button>
+        <div class="qmid"><div class="lang" id="lang2"></div><button class="qbtn" onclick="closeQuiz()" data-t="close"></button></div>
+      </div>
+      <div class="bar"><i id="progress"></i></div>
+      <div class="qmeta"><span id="qcount"></span><span id="qleft"></span></div>
+    </div>
+  </div>
+  <div class="qbody" id="qbody"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+<script>
+/* =====================================================================
+   1. EDIT THESE SETTINGS
+   ===================================================================== */
+const CONFIG = {
+  brand: "WeDo Transformation",
+  coachName: "Erica",
+
+  // Your WhatsApp number with country code, digits only (e.g. "6591234567").
+  whatsapp: "6591370233",
+
+  // Your Calendly link (e.g. "https://calendly.com/yourname/free-consult").
+  // Leave empty "" and the booking button opens WhatsApp instead.
+  calendlyUrl: "",
+
+  // Paste your Google Apps Script Web app URL here (ends in /exec). See README step 4.
+  sheetUrl: "",
+
+  // Social links. Leave any you don't use as "".
+  instagram: "https://instagram.com/ericachanxw",
+  tiktok: "https://tiktok.com/@ericacxw",
+  threads: "https://www.threads.net/@ericachanxw",
+
+  // Show the yellow promo bar at the top? (edit its wording in TEXT below, "promo")
+  showPromo: true,
+
+  // Client result photos: img/results/01, 02 ... Set how many you've added.
+  resultsCount: 1,
+  resultsShownFirst: 6,
+
+  // Languages offered in the switch, in order. Remove one to hide it, e.g. ["en","zh"].
+  languages: ["en", "zh", "ms"],
+  defaultLanguage: "en"
+};
+
+/* =====================================================================
+   2. ALL THE WORDS ON THE PAGE, IN EACH LANGUAGE
+   en = English, zh = 中文 (Simplified Chinese), ms = Bahasa Melayu
+   {name} = coach name, {brand} = brand name. Keep the {...} bits as they are.
+   ===================================================================== */
+const LANG_LABEL = {en:"EN", zh:"中文", ms:"BM"};
+
+const TEXT = {
+/* ----------------------------- ENGLISH ----------------------------- */
+en: {
+  promo: "🔥 21-Day WeDo Challenge: 7–27 Dec. Limited spots. <a href=\"#\" onclick=\"openQuiz();return false\">Take the check to apply</a>",
+  faq_nav:"FAQ", pill:"The 2-Minute Fat-Loss Check",
+  h1:"Tried everything and the weight <span class='red'>still won't move?</span>",
+  lead:"16 quick taps. Get your Fat-Loss Score across 4 pillars, see which habit is quietly holding you back, and what to fix first.",
+  cta:"Start my free check →", tick1:"Free", tick2:"About 2 minutes", tick3:"Instant results",
+  ring:"Fat-Loss Score", sample:"sample",
+  why_eyebrow:"Why it matters", why_h2:"It's not your willpower.",
+  why_lead:"Fat loss stands on 4 pillars. Most women only work on one (usually \"eat less, move more\") and wonder why it stops working. When one pillar is weak, the whole thing wobbles.",
+  b1h:"4 pillars, one score", b1p:"Nutrition, movement, sleep & stress and mindset, rolled into one Fat-Loss Score.",
+  b2h:"Built around real life", b2p:"Made for busy working women. No crash diets, no 2-hour gym sessions.",
+  b3h:"A real coach follows up", b3p:"No bots. Coach {name} walks you through your result and your first steps, free.",
+  before:"BEFORE", after:"AFTER", story_eyebrow:"My story",
+  storyTitle:"Hi, I'm Coach Erica",
+  story:[
+    "<b style='color:#111'>In school I was the heaviest girl on the rock climbing team.</b> It messed with my confidence more than I let anyone see.",
+    "Eleven years ago I walked into a Fitclub as a member. No plan, just tired of feeling that way. I lost my first 5kg, then kept going, became a junior coach, and eventually co-founded the club.",
+    "<div class='quote'>You don't need a crash diet or 2-hour gym sessions. You need the right structure.</div>",
+    "Today I compete in streetlifting and have coached 100+ busy working women who'd tried everything and thought it was too late. It wasn't."
+  ],
+  results_eyebrow:"Client results", results_h2:"They thought it was <span class='red'>too late</span> too.",
+  see_more:"See {n} more results",
+  resultsNote:"Results are not typical; individual results vary and depend on consistency. Shared with each client's permission.",
+  faq_eyebrow:"FAQ", faq_h2:"Frequently asked questions",
+  final_h2:"Find out what's <span class='yel'>really</span> holding you back",
+  final_lead:"It takes about two minutes, and your result shows up straight away.",
+  disclaimer:"This check is a general self-assessment for education only. It is not a medical test or diagnosis. If you have a medical condition or concern, please speak to your doctor.",
+  faq:[
+    ["Is the check really free?", "Yes. The check, your result and the body scan / wellness profile are all free. If you'd like to work with me after, I'll explain the options. No pressure."],
+    ["What happens after I finish?", "You see your Fat-Loss Score and your weakest pillar straight away. Then I'll WhatsApp you to walk you through it and set up your free session."],
+    ["How much does coaching cost?", "It depends on your goals and what support you need, so I'll go through the options with you on your free session. No surprises."],
+    ["I've tried everything. Why would this be different?", "Most women I coach have tried keto, fasting, running, slimming centres, you name it. The check shows which pillar those attempts skipped. That's usually the missing piece."],
+    ["I'm very busy. Can I still do this?", "Yes. My clients are busy working women. We build around your schedule, not the other way round."],
+    ["Do I have to give up rice or my favourite food?", "No. We work on structure and portions, not banning food. You'll learn how to fit what you love into your week."],
+    ["I'm not in Singapore. Can I still join?", "Yes! WeDo Transformation coaching runs online too. You'll get your wellness profile done through our app."]
+  ],
+  pillars:{food:["Nutrition","What, when and how much you eat. Not dieting. Structure."],
+           move:["Movement","Strength training plus daily steps. Not endless cardio."],
+           recovery:["Sleep & Stress","Poor sleep and high stress make fat loss an uphill fight."],
+           mindset:["Mindset & Habits","Why you start strong and fall off. Every. Single. Time."]},
+  // quiz screens
+  back:"← Back", close:"✕ Close", qcount:"Question {i} of {n}", left2:"About 2 min left", left1:"About 1 min left",
+  halfway:"🎉 Halfway there! Just {n} to go.", toast:"<b>{p}</b> done. {n} to go.",
+  an_eyebrow:"Check complete", an_h2:"Your personal result is almost ready",
+  an_p:"We're reading your answers with a focus on losing <b>{g}</b> and keeping it off.",
+  an_steps:["Calculating your Fat-Loss Score","Mapping your 4 pillars","Finding your weakest pillar","Tailoring your next steps"],
+  r_done:"Check complete", r_named:"{name}, here's your result", r_title:"Your Fat-Loss Score",
+  st_good:"Strong foundation", st_mid:"Room to grow", st_bad:"Needs attention",
+  weak_small:"Your weakest pillar is",
+  lock_b:"Your full report is one step away", lock_s:"Unlock your 4-pillar breakdown, why you're stuck and 3 things to start this week.",
+  f_name:"First name", f_name_ph:"Your first name", f_wa:"WhatsApp number", f_email:"Email", optional:"(optional)", other:"Other",
+  consent:"I agree to receive my results and a free consultation invitation from {brand} by WhatsApp or email.",
+  submit:"See my full report →", coach_wa:"Coach {name} will WhatsApp you to walk you through your result.",
+  privacy:"🔒 Your details are only seen by Coach {name} and used to follow up on your result, in line with Singapore's PDPA. Never sold or shared.",
+  e_name:"Please add your first name.", e_wa:"Please add a valid WhatsApp number.", e_email:"That email doesn't look right.", e_consent:"Please tick the box so I can send you your result.",
+  why_stuck:"Why you're stuck", tips_h:"3 things to start this week",
+  fit_yes:"You're a great fit", fit_later:"When you're ready", claim:"Claim your {offer}", want_help:"Want help fixing this?",
+  later_p:"Start with the tips above. When you want a plan built around your schedule, book your {offer}. No cost, no pressure.",
+  book:"📅 Book my {offer}", wa_me:"💬 Or WhatsApp me", retake:"↺ Retake the check",
+  booked_h:"You're booked! 🎉", booked_p:"Check your email for the details. See you soon, {name}.",
+  offerLocal:"free body analysis scan",
+  offerLocalDesc:"Come down to Hoseh Fitclub for a free body composition scan. You'll see your body fat, muscle and visceral fat numbers, and we'll map out your next steps together.",
+  offerOnline:"free online wellness profile",
+  offerOnlineDesc:"We'll do your wellness profile online through the WeDo Transformation app, then hop on a short call to map out your next steps together.",
+  wa_msg:"Hi {coach}! I'm {name}. I just did your Fat-Loss Check and scored {score}. My weakest pillar is {pillar} and I'd like to book my {offer}.",
+  results:{
+    food:{body:"You're not lacking discipline. You're lacking structure. When meals are rushed, low in protein and topped up with sweet drinks, you stay hungry and end up eating more later. That's why cutting harder never sticks.",
+      tips:["Build each meal around a palm-sized portion of protein first, then add veg and carbs.","Swap one sweetened drink a day for water or an unsweetened version. That alone can save hundreds of calories a week.","Plan tomorrow's lunch tonight so you're not deciding when you're starving."]},
+    move:{body:"More cardio isn't the answer. Without strength training you lose muscle as you lose weight, your metabolism slows, and the scale gets stuck. Muscle is what keeps the weight off.",
+      tips:["Start with 2 short strength sessions a week. 30 minutes is enough.","Add a 10-minute walk after lunch or dinner. Steps add up faster than gym hours.","Track your steps for one week just to see your real baseline."]},
+    recovery:{body:"Short sleep and high stress push up your hunger and cravings, especially for sugar and late-night snacks. You can eat 'perfectly' and still feel stuck when you're running on empty.",
+      tips:["Pick a fixed 'lights off' time and protect it like a meeting.","Put your phone away 30 minutes before bed.","Notice what you reach for when stressed. Have a non-food go-to ready: a walk, a shower, a call."]},
+    mindset:{body:"You know what to do. The problem is the all-or-nothing cycle: start strong, miss a day, give up, restart Monday. Willpower runs out. Habits and accountability don't.",
+      tips:["Aim for 80% consistent, not 100% perfect. One off meal doesn't cancel your week.","Choose ONE habit for the next 14 days and tick it off daily.","Get someone to check in on you. Accountability is the #1 thing my clients say made the difference."]}
+  },
+  q:{
+    goal:{sec:"Your goal", q:"How much weight would you like to lose?", opts:["Less than 5kg","5–10kg","10–20kg","More than 20kg"]},
+    past:{sec:"What you've tried", q:"What have you tried before?", help:"Pick the one that sounds most like you.", opts:["Crash diets, keto or fasting","Running or gym on my own","Slimming centres, pills or teas","Honestly? All of the above","Nothing serious yet"]},
+    meals:{sec:"Nutrition", q:"What does a usual workday of eating look like?", opts:["Skip breakfast, rush lunch, big dinner","Whatever's quick and near the office","Mostly okay, but weekends undo everything","Planned, balanced meals most days"]},
+    protein:{sec:"Nutrition", q:"How often do your meals have a palm-sized portion of protein?", help:"Eggs, chicken, fish, tofu, Greek yogurt, a protein shake…", opts:["Rarely, I'm mostly rice, noodles or bread","Maybe one meal a day","Most meals","Every meal, I make sure of it"]},
+    drinks:{sec:"Nutrition", q:"Sweetened drinks: bubble tea, sweet coffee, juice, alcohol?", opts:["Every day, sometimes more than one","A few times a week","Once a week or less","Almost never, mostly water or unsweetened"]},
+    night:{sec:"Nutrition", q:"How often do you snack at night?", opts:["Most nights, it's my 'me time'","A few times a week","Once in a while","Hardly ever"]},
+    strength:{sec:"Movement", q:"How many strength workouts do you do a week?", help:"Weights, resistance bands, bodyweight training. Not just cardio.", opts:["None","1","2","3 or more"]},
+    steps:{sec:"Movement", q:"On a normal workday, how much do you move?", opts:["Desk → commute → sofa. Under 4,000 steps","About 4,000–7,000 steps","About 7,000–10,000 steps","10,000+ steps"]},
+    sleep:{sec:"Sleep & Stress", q:"How many hours do you usually sleep?", opts:["Less than 5","5–6","6–7","7 or more"]},
+    stress:{sec:"Sleep & Stress", q:"When you're stressed or tired, what happens?", opts:["I eat. Sweet, salty, anything","I skip workouts and order in","Some days I cope, some days I don't","I've got ways to handle it that aren't food"]},
+    falloff:{sec:"Mindset & Habits", q:"How do your past attempts usually end?", opts:["I quit within 1–2 weeks","Work or life gets busy and it falls apart","I lose some, then it creeps back","I stay consistent, I just don't see results"]},
+    belief:{sec:"Mindset & Habits", q:"Be honest: do you believe you can actually do it this time?", opts:["Not really, I think it's too late for me","I want to, but I doubt myself","I'm hopeful","Yes, I just need the right plan"]},
+    location:{sec:"Almost done", q:"Where are you based?", help:"So I can offer you the right free session.", opts:["Singapore","Malaysia","Somewhere else"]},
+    start:{sec:"Almost done", q:"When would you like to start?", opts:["Right now, this month","In 1–3 months","Just exploring for now"]},
+    commit:{sec:"Almost done", q:"How committed are you to changing this?", lo:"Just curious", hi:"All in"},
+    invest:{sec:"Almost done", q:"If the plan fits you, are you open to investing in a coach?", opts:["Yes, I'm ready to get help","Depends on the investment","Not right now"]}
+  }
+},
+
+/* ----------------------------- 中文 ----------------------------- */
+zh: {
+  promo: "🔥 21天 WeDo 挑战：12月7日至27日，名额有限。<a href=\"#\" onclick=\"openQuiz();return false\">做测试报名</a>",
+  faq_nav:"常见问题", pill:"2分钟减脂测试",
+  h1:"什么方法都试过了，体重<span class='red'>还是降不下来？</span>",
+  lead:"只需16题，测出你的减脂分数，看看4大支柱中是哪一个在拖你后腿，以及应该先改什么。",
+  cta:"开始免费测试 →", tick1:"免费", tick2:"约2分钟", tick3:"立即出结果",
+  ring:"减脂分数", sample:"示例",
+  why_eyebrow:"为什么重要", why_h2:"不是你意志力不够。",
+  why_lead:"减脂靠的是4大支柱。大多数女生只顾着其中一个（通常是“少吃多动”），然后不明白为什么没效果。只要一根支柱不稳，整个就会垮。",
+  b1h:"4大支柱，一个分数", b1p:"饮食、运动、睡眠与压力、心态，合成一个减脂分数。",
+  b2h:"配合真实生活", b2p:"专为忙碌的职业女性设计。不节食，不用在健身房泡2小时。",
+  b3h:"真人教练跟进", b3p:"不是机器人。{name}教练会免费为你讲解结果和第一步。",
+  before:"之前", after:"之后", story_eyebrow:"我的故事",
+  storyTitle:"嗨，我是 Erica 教练",
+  story:[
+    "<b style='color:#111'>上学时，我是攀岩队里最重的女生。</b>这件事对我自信心的打击，比我愿意让人看到的还要大。",
+    "十一年前，我以会员身份走进了一家健身俱乐部。没有什么计划，只是厌倦了那种感觉。我减掉了第一个5公斤，然后坚持下去，成为初级教练，最后成为俱乐部的联合创办人。",
+    "<div class='quote'>你不需要节食，也不需要在健身房泡2小时。你需要的是对的结构。</div>",
+    "现在我参加力量举（streetlifting）比赛，也指导过100多位忙碌的职业女性。她们什么都试过，以为已经太迟了。其实并不迟。"
+  ],
+  results_eyebrow:"学员成果", results_h2:"她们也曾以为<span class='red'>已经太迟了</span>。",
+  see_more:"查看另外{n}个成果",
+  resultsNote:"成果并非典型，因人而异，取决于坚持程度。所有照片均已获得学员同意分享。",
+  faq_eyebrow:"常见问题", faq_h2:"常见问题",
+  final_h2:"找出<span class='yel'>真正</span>拖你后腿的原因",
+  final_lead:"只需约两分钟，马上看到结果。",
+  disclaimer:"本测试仅为一般自我评估，供参考之用，并非医疗检测或诊断。如有健康问题或疑虑，请咨询医生。",
+  faq:[
+    ["这个测试真的免费吗？","是的。测试、结果和身体成分分析／线上健康评估都是免费的。如果之后你想跟我合作，我会向你说明选项，没有压力。"],
+    ["做完测试后会怎样？","你会马上看到你的减脂分数和最弱的支柱。之后我会通过 WhatsApp 联系你，为你讲解结果并安排免费咨询。"],
+    ["教练配套要多少钱？","这取决于你的目标和需要的支持，所以我会在免费咨询时和你一起看选项。不会有意外费用。"],
+    ["我什么方法都试过了，这次会有什么不同？","我指导过的大多数学员都试过生酮、断食、跑步、瘦身中心等等。这个测试会告诉你，之前的方法漏掉了哪一根支柱，那通常就是缺失的那一块。"],
+    ["我很忙，也可以做到吗？","可以。我的学员都是忙碌的职业女性。我们会配合你的时间表，而不是让你迁就计划。"],
+    ["我需要戒掉米饭或我爱吃的食物吗？","不需要。我们调整的是饮食结构和分量，而不是禁止食物。你会学会怎么把喜欢的食物安排进你的一周。"],
+    ["我不在新加坡，也可以参加吗？","可以！WeDo Transformation 也有线上教练服务。你可以通过我们的应用完成健康评估。"]
+  ],
+  pillars:{food:["饮食","吃什么、什么时候吃、吃多少。不是节食，是结构。"],
+           move:["运动","力量训练加上每日步数，而不是无止境的有氧。"],
+           recovery:["睡眠与压力","睡不好、压力大，减脂就变成逆水行舟。"],
+           mindset:["心态与习惯","为什么你总是开头很猛，然后放弃。每一次都这样。"]},
+  back:"← 返回", close:"✕ 关闭", qcount:"第 {i} 题，共 {n} 题", left2:"约剩2分钟", left1:"约剩1分钟",
+  halfway:"🎉 已经过半！只剩{n}题。", toast:"<b>{p}</b> 完成！还剩{n}题。",
+  an_eyebrow:"测试完成", an_h2:"你的专属结果快好了",
+  an_p:"我们正在根据你的目标（减<b>{g}</b>并保持不反弹）分析你的答案。",
+  an_steps:["计算你的减脂分数","分析你的4大支柱","找出你最弱的支柱","定制你的下一步"],
+  r_done:"测试完成", r_named:"{name}，这是你的结果", r_title:"你的减脂分数",
+  st_good:"基础稳固", st_mid:"还有进步空间", st_bad:"需要关注",
+  weak_small:"你最弱的支柱是",
+  lock_b:"只差一步就能看到完整报告", lock_s:"解锁你的4大支柱分析、卡住的原因，以及本周就能开始的3件事。",
+  f_name:"名字", f_name_ph:"你的名字", f_wa:"WhatsApp 号码", f_email:"电子邮件", optional:"（选填）", other:"其他",
+  consent:"我同意通过 WhatsApp 或电子邮件接收我的结果，以及 {brand} 的免费咨询邀请。",
+  submit:"查看完整报告 →", coach_wa:"{name}教练会通过 WhatsApp 联系你，为你讲解结果。",
+  privacy:"🔒 你的资料只有{name}教练能看到，仅用于跟进你的结果，符合新加坡《个人资料保护法》（PDPA）。绝不出售或分享。",
+  e_name:"请填写你的名字。", e_wa:"请填写有效的 WhatsApp 号码。", e_email:"电子邮件格式好像不对。", e_consent:"请勾选同意，我才能把结果发给你。",
+  why_stuck:"你为什么会卡住", tips_h:"本周就能开始的3件事",
+  fit_yes:"你非常适合", fit_later:"准备好了再来", claim:"领取你的{offer}", want_help:"需要帮忙改善吗？",
+  later_p:"先从上面的建议开始。想要一个配合你时间表的计划时，就预约你的{offer}吧。免费，没有压力。",
+  book:"📅 预约我的{offer}", wa_me:"💬 或 WhatsApp 我", retake:"↺ 重新测试",
+  booked_h:"预约成功！🎉", booked_p:"详情已发送到你的邮箱。{name}，很快见！",
+  offerLocal:"免费身体成分分析",
+  offerLocalDesc:"来 Hoseh Fitclub 做一次免费的身体成分检测。你会看到体脂、肌肉量和内脏脂肪数据，我们再一起规划下一步。",
+  offerOnline:"免费线上健康评估",
+  offerOnlineDesc:"我们会通过 WeDo Transformation 应用为你做线上健康评估，再简单通个电话，一起规划下一步。",
+  wa_msg:"嗨 {coach}！我是{name}。我刚做完你的减脂测试，得了{score}分。我最弱的支柱是{pillar}，我想预约{offer}。",
+  results:{
+    food:{body:"你缺的不是自律，而是结构。三餐匆忙、蛋白质不够，再加上含糖饮料，你会一直觉得饿，结果之后吃得更多。所以越拼命少吃，越难坚持。",
+      tips:["每一餐先放一个手掌大小的蛋白质，再加蔬菜和淀粉。","每天把一杯含糖饮料换成水或无糖版本，光是这样一周就能少吃好几百卡路里。","前一晚就计划好明天的午餐，免得饿的时候才临时决定。"]},
+    move:{body:"多做有氧不是答案。没有力量训练，你在减重的同时也会流失肌肉，代谢变慢，体重就卡住了。肌肉才是让你不反弹的关键。",
+      tips:["从每周2次短时间的力量训练开始，30分钟就够了。","午餐或晚餐后散步10分钟，步数累积比泡健身房更快。","记录一周的步数，看看你真实的基础活动量。"]},
+    recovery:{body:"睡眠不足和压力大会让你更饿、更嘴馋，特别是甜食和宵夜。就算吃得很“完美”，身体透支时还是会卡住。",
+      tips:["定一个固定的“关灯时间”，像开会一样守住它。","睡前30分钟把手机放下。","留意压力大时你会伸手拿什么，准备一个不靠食物的替代方法：散步、洗澡、打个电话。"]},
+    mindset:{body:"你知道该做什么。问题在于“全有或全无”的循环：开头很猛，漏掉一天，放弃，然后说下个星期一再开始。意志力会用完，但习惯和有人督促不会。",
+      tips:["目标是80%的坚持，不是100%的完美。一餐吃多了不会毁掉你的一整周。","未来14天只选一个习惯，每天打勾。","找一个人定期跟进你。学员们都说，有人督促是最大的关键。"]}
+  },
+  q:{
+    goal:{sec:"你的目标", q:"你想减多少体重？", opts:["少于5公斤","5–10公斤","10–20公斤","超过20公斤"]},
+    past:{sec:"你试过的方法", q:"你以前试过什么方法？", help:"选最像你的那一个。", opts:["节食、生酮或断食","自己跑步或去健身房","瘦身中心、减肥药或减肥茶","老实说？全部都试过","还没认真试过"]},
+    meals:{sec:"饮食", q:"平时上班日，你的饮食是怎样的？", opts:["不吃早餐、午餐随便、晚餐吃很多","办公室附近什么快就吃什么","平日还好，但周末全部破功","大部分日子都是有计划、均衡的餐"]},
+    protein:{sec:"饮食", q:"你的餐里多久会有一个手掌大小的蛋白质？", help:"鸡蛋、鸡肉、鱼、豆腐、希腊酸奶、蛋白奶昔……", opts:["很少，主要是饭、面或面包","大概一天一餐","大部分餐都有","每一餐都有，我会特别注意"]},
+    drinks:{sec:"饮食", q:"含糖饮料：珍珠奶茶、甜咖啡、果汁、酒？", opts:["每天都喝，有时不止一杯","一周几次","一周一次或更少","几乎不喝，多数喝水或无糖饮料"]},
+    night:{sec:"饮食", q:"你多常在晚上吃零食或宵夜？", opts:["大部分晚上，那是我的“自我时间”","一周几次","偶尔","几乎不会"]},
+    strength:{sec:"运动", q:"你一周做几次力量训练？", help:"重量训练、弹力带、自重训练，不只是有氧。", opts:["没有","1次","2次","3次或以上"]},
+    steps:{sec:"运动", q:"平常上班日，你的活动量有多少？", opts:["办公桌 → 通勤 → 沙发，不到4,000步","大约4,000–7,000步","大约7,000–10,000步","10,000步以上"]},
+    sleep:{sec:"睡眠与压力", q:"你通常睡几个小时？", opts:["少于5小时","5–6小时","6–7小时","7小时或以上"]},
+    stress:{sec:"睡眠与压力", q:"当你压力大或很累的时候，会怎样？", opts:["我会吃。甜的、咸的，什么都吃","不运动，直接叫外卖","有时撑得住，有时撑不住","我有不靠食物的减压方法"]},
+    falloff:{sec:"心态与习惯", q:"你以前的尝试通常是怎么结束的？", opts:["1–2周内就放弃","工作或生活一忙就全乱了","瘦了一些，然后又慢慢胖回来","我一直很坚持，只是看不到效果"]},
+    belief:{sec:"心态与习惯", q:"老实说：你相信这次真的能做到吗？", opts:["不太相信，我觉得对我来说已经太迟了","我想，但我怀疑自己","我抱着希望","相信，我只需要对的计划"]},
+    location:{sec:"快完成了", q:"你住在哪里？", help:"这样我才能为你安排合适的免费咨询。", opts:["新加坡","马来西亚","其他地方"]},
+    start:{sec:"快完成了", q:"你想什么时候开始？", opts:["现在，这个月","1–3个月内","只是先了解看看"]},
+    commit:{sec:"快完成了", q:"你有多想改变这个情况？", lo:"只是好奇", hi:"全力以赴"},
+    invest:{sec:"快完成了", q:"如果计划适合你，你愿意投资请一位教练吗？", opts:["愿意，我准备好接受帮助了","要看费用","现在不考虑"]}
+  }
+},
+
+/* ----------------------------- BAHASA MELAYU ----------------------------- */
+ms: {
+  promo: "🔥 Cabaran WeDo 21 Hari: 7–27 Dis. Tempat terhad. <a href=\"#\" onclick=\"openQuiz();return false\">Ambil ujian untuk mohon</a>",
+  faq_nav:"Soalan Lazim", pill:"Ujian Bakar Lemak 2 Minit",
+  h1:"Dah cuba macam-macam, tapi berat badan <span class='red'>masih tak turun?</span>",
+  lead:"16 soalan pantas. Dapatkan Skor Bakar Lemak anda merentas 4 tonggak, lihat tabiat mana yang diam-diam menghalang anda, dan apa yang perlu diubah dahulu.",
+  cta:"Mula ujian percuma →", tick1:"Percuma", tick2:"Lebih kurang 2 minit", tick3:"Keputusan segera",
+  ring:"Skor Bakar Lemak", sample:"contoh",
+  why_eyebrow:"Kenapa ia penting", why_h2:"Bukan sebab anda kurang disiplin.",
+  why_lead:"Bakar lemak berdiri atas 4 tonggak. Kebanyakan wanita hanya fokus pada satu (biasanya \"kurang makan, banyak bergerak\") dan hairan kenapa ia tak berkesan. Bila satu tonggak lemah, semuanya goyah.",
+  b1h:"4 tonggak, satu skor", b1p:"Pemakanan, pergerakan, tidur & stres serta minda, digabung jadi satu Skor Bakar Lemak.",
+  b2h:"Sesuai dengan kehidupan sebenar", b2p:"Untuk wanita bekerja yang sibuk. Tiada diet melampau, tiada sesi gim 2 jam.",
+  b3h:"Jurulatih sebenar akan hubungi anda", b3p:"Bukan bot. Coach {name} akan terangkan keputusan dan langkah pertama anda, percuma.",
+  before:"SEBELUM", after:"SELEPAS", story_eyebrow:"Kisah saya",
+  storyTitle:"Hai, saya Coach Erica",
+  story:[
+    "<b style='color:#111'>Masa sekolah, saya gadis paling berat dalam pasukan panjat tebing.</b> Ia menjejaskan keyakinan saya lebih daripada yang saya tunjukkan.",
+    "Sebelas tahun lalu saya masuk ke sebuah fitclub sebagai ahli. Tiada pelan, cuma dah penat rasa begitu. Saya turunkan 5kg pertama, kemudian teruskan, jadi jurulatih junior, dan akhirnya menjadi pengasas bersama kelab itu.",
+    "<div class='quote'>Anda tak perlukan diet melampau atau sesi gim 2 jam. Anda perlukan struktur yang betul.</div>",
+    "Hari ini saya bertanding dalam streetlifting dan telah membimbing 100+ wanita bekerja yang sibuk, yang dah cuba macam-macam dan sangka dah terlambat. Sebenarnya belum."
+  ],
+  results_eyebrow:"Hasil pelanggan", results_h2:"Mereka juga sangka <span class='red'>dah terlambat</span>.",
+  see_more:"Lihat {n} lagi hasil",
+  resultsNote:"Keputusan bukan tipikal; hasil individu berbeza dan bergantung pada konsistensi. Dikongsi dengan izin setiap pelanggan.",
+  faq_eyebrow:"Soalan lazim", faq_h2:"Soalan yang kerap ditanya",
+  final_h2:"Ketahui apa yang <span class='yel'>sebenarnya</span> menghalang anda",
+  final_lead:"Ambil masa lebih kurang dua minit, dan keputusan keluar serta-merta.",
+  disclaimer:"Ujian ini ialah penilaian kendiri umum untuk tujuan pendidikan sahaja. Ia bukan ujian perubatan atau diagnosis. Jika anda ada masalah atau kebimbangan kesihatan, sila rujuk doktor.",
+  faq:[
+    ["Betul ke ujian ini percuma?","Ya. Ujian, keputusan dan imbasan badan / profil kesihatan semuanya percuma. Kalau anda mahu bekerja dengan saya selepas itu, saya akan terangkan pilihan yang ada. Tiada tekanan."],
+    ["Apa jadi selepas saya habis ujian?","Anda akan nampak Skor Bakar Lemak dan tonggak paling lemah anda serta-merta. Kemudian saya akan WhatsApp anda untuk terangkan keputusan dan aturkan sesi percuma anda."],
+    ["Berapa kos bimbingan?","Ia bergantung pada matlamat anda dan sokongan yang anda perlukan, jadi saya akan terangkan pilihan dalam sesi percuma anda. Tiada kejutan."],
+    ["Saya dah cuba macam-macam. Kenapa kali ini berbeza?","Kebanyakan wanita yang saya bimbing dah cuba keto, puasa, lari, pusat pelangsingan dan macam-macam lagi. Ujian ini tunjukkan tonggak mana yang tertinggal dalam usaha-usaha itu. Biasanya itulah kepingan yang hilang."],
+    ["Saya sangat sibuk. Boleh ke saya buat?","Boleh. Pelanggan saya semuanya wanita bekerja yang sibuk. Kita susun ikut jadual anda, bukan sebaliknya."],
+    ["Perlu ke saya berhenti makan nasi atau makanan kegemaran?","Tidak. Kita fokus pada struktur dan saiz hidangan, bukan larang makanan. Anda akan belajar cara masukkan makanan kegemaran dalam minggu anda."],
+    ["Saya bukan di Singapura. Boleh ke saya sertai?","Boleh! Bimbingan WeDo Transformation juga dijalankan dalam talian. Profil kesihatan anda akan dibuat melalui aplikasi kami."]
+  ],
+  pillars:{food:["Pemakanan","Apa, bila dan berapa banyak anda makan. Bukan diet. Struktur."],
+           move:["Pergerakan","Latihan kekuatan dan langkah harian. Bukan kardio tanpa henti."],
+           recovery:["Tidur & Stres","Kurang tidur dan stres tinggi buat bakar lemak jadi lebih sukar."],
+           mindset:["Minda & Tabiat","Kenapa anda mula bersemangat, lepas tu berhenti. Setiap. Kali."]},
+  back:"← Kembali", close:"✕ Tutup", qcount:"Soalan {i} daripada {n}", left2:"Lebih kurang 2 minit lagi", left1:"Lebih kurang 1 minit lagi",
+  halfway:"🎉 Separuh jalan! Tinggal {n} lagi.", toast:"<b>{p}</b> selesai. Tinggal {n} lagi.",
+  an_eyebrow:"Ujian selesai", an_h2:"Keputusan peribadi anda hampir siap",
+  an_p:"Kami sedang membaca jawapan anda dengan fokus untuk turunkan <b>{g}</b> dan kekalkannya.",
+  an_steps:["Mengira Skor Bakar Lemak anda","Memetakan 4 tonggak anda","Mencari tonggak paling lemah","Menyesuaikan langkah seterusnya"],
+  r_done:"Ujian selesai", r_named:"{name}, ini keputusan anda", r_title:"Skor Bakar Lemak anda",
+  st_good:"Asas kukuh", st_mid:"Ada ruang untuk diperbaiki", st_bad:"Perlu perhatian",
+  weak_small:"Tonggak paling lemah anda ialah",
+  lock_b:"Laporan penuh anda tinggal satu langkah lagi", lock_s:"Buka analisis 4 tonggak, sebab anda tersekat dan 3 perkara untuk dimulakan minggu ini.",
+  f_name:"Nama pertama", f_name_ph:"Nama anda", f_wa:"Nombor WhatsApp", f_email:"E-mel", optional:"(pilihan)", other:"Lain-lain",
+  consent:"Saya bersetuju menerima keputusan saya dan jemputan konsultasi percuma daripada {brand} melalui WhatsApp atau e-mel.",
+  submit:"Lihat laporan penuh →", coach_wa:"Coach {name} akan WhatsApp anda untuk terangkan keputusan anda.",
+  privacy:"🔒 Maklumat anda hanya dilihat oleh Coach {name} dan digunakan untuk susulan keputusan anda, selaras dengan PDPA Singapura. Tidak akan dijual atau dikongsi.",
+  e_name:"Sila isi nama anda.", e_wa:"Sila isi nombor WhatsApp yang sah.", e_email:"E-mel itu nampak tak betul.", e_consent:"Sila tandakan kotak supaya saya boleh hantar keputusan anda.",
+  why_stuck:"Kenapa anda tersekat", tips_h:"3 perkara untuk dimulakan minggu ini",
+  fit_yes:"Anda sangat sesuai", fit_later:"Bila anda dah bersedia", claim:"Tuntut {offer} anda", want_help:"Perlukan bantuan untuk perbaiki ini?",
+  later_p:"Mulakan dengan tips di atas. Bila anda mahukan pelan yang ikut jadual anda, tempah {offer} anda. Percuma, tiada tekanan.",
+  book:"📅 Tempah {offer} saya", wa_me:"💬 Atau WhatsApp saya", retake:"↺ Ambil semula ujian",
+  booked_h:"Tempahan berjaya! 🎉", booked_p:"Semak e-mel anda untuk butiran. Jumpa nanti, {name}.",
+  offerLocal:"imbasan analisis badan percuma",
+  offerLocalDesc:"Datang ke Hoseh Fitclub untuk imbasan komposisi badan percuma. Anda akan nampak angka lemak badan, otot dan lemak viseral, dan kita rancang langkah seterusnya bersama.",
+  offerOnline:"profil kesihatan dalam talian percuma",
+  offerOnlineDesc:"Kita akan buat profil kesihatan anda dalam talian melalui aplikasi WeDo Transformation, kemudian berbual sekejap untuk rancang langkah seterusnya bersama.",
+  wa_msg:"Hai {coach}! Saya {name}. Saya baru buat Ujian Bakar Lemak anda dan dapat skor {score}. Tonggak paling lemah saya ialah {pillar} dan saya mahu tempah {offer}.",
+  results:{
+    food:{body:"Anda bukan kurang disiplin. Anda kurang struktur. Bila makan tergesa-gesa, kurang protein dan ditambah minuman manis, anda terus rasa lapar dan akhirnya makan lebih banyak kemudian. Sebab itulah makan lebih sedikit tak pernah kekal.",
+      tips:["Bina setiap hidangan dengan protein sebesar tapak tangan dahulu, kemudian tambah sayur dan karbohidrat.","Tukar satu minuman manis sehari kepada air atau versi tanpa gula. Itu saja boleh jimat ratusan kalori seminggu.","Rancang makan tengah hari esok pada malam ini supaya anda tak buat keputusan semasa kelaparan."]},
+    move:{body:"Lebih banyak kardio bukan jawapannya. Tanpa latihan kekuatan, anda hilang otot semasa turun berat, metabolisme jadi perlahan, dan penimbang tersekat. Otot yang membantu kekalkan berat badan.",
+      tips:["Mula dengan 2 sesi latihan kekuatan pendek seminggu. 30 minit pun cukup.","Tambah jalan kaki 10 minit selepas makan tengah hari atau malam. Langkah terkumpul lebih cepat daripada jam di gim.","Jejak langkah anda selama seminggu untuk lihat tahap sebenar anda."]},
+    recovery:{body:"Kurang tidur dan stres tinggi meningkatkan rasa lapar dan keinginan makan, terutamanya gula dan snek lewat malam. Anda boleh makan dengan 'sempurna' dan masih tersekat bila badan keletihan.",
+      tips:["Tetapkan waktu 'tutup lampu' yang tetap dan jaga ia macam mesyuarat.","Letak telefon jauh 30 minit sebelum tidur.","Perhatikan apa yang anda capai bila stres. Sediakan alternatif tanpa makanan: jalan kaki, mandi, telefon kawan."]},
+    mindset:{body:"Anda tahu apa yang perlu dibuat. Masalahnya kitaran 'semua atau tiada': mula bersemangat, terlepas sehari, putus asa, mula semula Isnin depan. Semangat boleh habis. Tabiat dan akauntabiliti tidak.",
+      tips:["Sasarkan 80% konsisten, bukan 100% sempurna. Satu hidangan terlebih tak rosakkan seminggu.","Pilih SATU tabiat untuk 14 hari akan datang dan tandakan setiap hari.","Dapatkan seseorang untuk semak kemajuan anda. Akauntabiliti ialah perkara #1 yang pelanggan saya kata membuat perbezaan."]}
+  },
+  q:{
+    goal:{sec:"Matlamat anda", q:"Berapa banyak berat badan yang anda mahu turunkan?", opts:["Kurang daripada 5kg","5–10kg","10–20kg","Lebih daripada 20kg"]},
+    past:{sec:"Apa yang pernah dicuba", q:"Apa yang pernah anda cuba sebelum ini?", help:"Pilih yang paling sama dengan anda.", opts:["Diet melampau, keto atau puasa","Lari atau gim sendiri","Pusat pelangsingan, pil atau teh","Jujurnya? Semua di atas","Belum cuba dengan serius"]},
+    meals:{sec:"Pemakanan", q:"Bagaimana pemakanan anda pada hari bekerja biasa?", opts:["Tak sarapan, makan tengah hari tergesa-gesa, makan malam banyak","Apa saja yang cepat dan dekat pejabat","Kebanyakannya okay, tapi hujung minggu rosak semua","Makanan terancang dan seimbang hampir setiap hari"]},
+    protein:{sec:"Pemakanan", q:"Berapa kerap hidangan anda ada protein sebesar tapak tangan?", help:"Telur, ayam, ikan, tauhu, yogurt Greek, shake protein…", opts:["Jarang, kebanyakannya nasi, mi atau roti","Mungkin satu hidangan sehari","Kebanyakan hidangan","Setiap hidangan, saya pastikan"]},
+    drinks:{sec:"Pemakanan", q:"Minuman manis: bubble tea, kopi manis, jus, alkohol?", opts:["Setiap hari, kadang-kadang lebih dari satu","Beberapa kali seminggu","Seminggu sekali atau kurang","Hampir tak pernah, kebanyakannya air atau tanpa gula"]},
+    night:{sec:"Pemakanan", q:"Berapa kerap anda makan snek waktu malam?", opts:["Hampir setiap malam, itu 'masa saya'","Beberapa kali seminggu","Sekali-sekala","Hampir tak pernah"]},
+    strength:{sec:"Pergerakan", q:"Berapa kali seminggu anda buat latihan kekuatan?", help:"Angkat berat, band rintangan, latihan berat badan. Bukan kardio sahaja.", opts:["Tiada","1","2","3 atau lebih"]},
+    steps:{sec:"Pergerakan", q:"Pada hari bekerja biasa, berapa banyak anda bergerak?", opts:["Meja → perjalanan → sofa. Bawah 4,000 langkah","Lebih kurang 4,000–7,000 langkah","Lebih kurang 7,000–10,000 langkah","10,000+ langkah"]},
+    sleep:{sec:"Tidur & Stres", q:"Berapa jam anda biasanya tidur?", opts:["Kurang daripada 5","5–6","6–7","7 atau lebih"]},
+    stress:{sec:"Tidur & Stres", q:"Bila anda stres atau penat, apa yang berlaku?", opts:["Saya makan. Manis, masin, apa saja","Saya ponteng senaman dan pesan makanan","Ada hari okay, ada hari tak","Saya ada cara uruskan stres tanpa makanan"]},
+    falloff:{sec:"Minda & Tabiat", q:"Bagaimana percubaan anda sebelum ini biasanya berakhir?", opts:["Saya berhenti dalam 1–2 minggu","Bila kerja atau hidup sibuk, semuanya berterabur","Turun sikit, lepas tu naik balik","Saya konsisten, cuma tak nampak hasil"]},
+    belief:{sec:"Minda & Tabiat", q:"Jujur: anda percaya anda boleh berjaya kali ini?", opts:["Tak sangat, saya rasa dah terlambat untuk saya","Saya mahu, tapi saya ragu-ragu","Saya ada harapan","Ya, saya cuma perlukan pelan yang betul"]},
+    location:{sec:"Hampir siap", q:"Anda tinggal di mana?", help:"Supaya saya boleh tawarkan sesi percuma yang sesuai.", opts:["Singapura","Malaysia","Tempat lain"]},
+    start:{sec:"Hampir siap", q:"Bila anda mahu mula?", opts:["Sekarang, bulan ini","Dalam 1–3 bulan","Sekadar meninjau dulu"]},
+    commit:{sec:"Hampir siap", q:"Sejauh mana anda komited untuk berubah?", lo:"Sekadar ingin tahu", hi:"Habis-habisan"},
+    invest:{sec:"Hampir siap", q:"Jika pelan itu sesuai, adakah anda terbuka untuk melabur dalam jurulatih?", opts:["Ya, saya bersedia dapatkan bantuan","Bergantung pada kos","Bukan sekarang"]}
+  }
+}
+};
+
+/* =====================================================================
+   3. QUIZ STRUCTURE AND SCORING (same for every language)
+   "pts" = points per answer (0–3), higher = stronger pillar.
+   ===================================================================== */
+const PILLAR_KEYS = ["food","move","recovery","mindset"];
+const PILLAR_ICON = {food:"🥗", move:"🏋️‍♀️", recovery:"😴", mindset:"🧠"};
+const QUESTIONS = [
+  {id:"goal"}, {id:"past"},
+  {id:"meals", pillar:"food", pts:[0,1,2,3]}, {id:"protein", pillar:"food", pts:[0,1,2,3]},
+  {id:"drinks", pillar:"food", pts:[0,1,2,3]}, {id:"night", pillar:"food", pts:[0,1,2,3]},
+  {id:"strength", pillar:"move", pts:[0,1,2,3]}, {id:"steps", pillar:"move", pts:[0,1,2,3]},
+  {id:"sleep", pillar:"recovery", pts:[0,1,2,3]}, {id:"stress", pillar:"recovery", pts:[0,1,2,3]},
+  {id:"falloff", pillar:"mindset", pts:[0,1,2,3]}, {id:"belief", pillar:"mindset", pts:[0,1,2,3]},
+  {id:"location"}, {id:"start"}, {id:"commit", type:"scale"}, {id:"invest"}
+];
+const COUNTRY_CODES = [["SG +65","65"],["MY +60","60"],["ID +62","62"],["PH +63","63"],["AU +61","61"],["other",""]];
+
+/* Who sees the booking calendar straight away? (a "hot lead")
+   Uses the answer number: start 0 = "Right now", invest 2 = "Not right now". */
+function qualifies(){
+  return pickIdx.start === 0 && Number(answers.commit) >= 7 && pickIdx.invest !== 2;
+}
+
+/* =====================================================================
+   Nothing below needs editing.
+   ===================================================================== */
+const $ = s => document.querySelector(s);
+const params = new URLSearchParams(location.search);
+const SOURCE = params.get("src") || "direct";
+let answers = {}, pickIdx = {}, step = 0, sentHalf = false, contact = {}, phase = "q", unlocked = false, busy = false;
+
+/* ---------- language ---------- */
+function pickLang(){
+  const want = (params.get("lang")||"").toLowerCase().replace("bm","ms").replace("cn","zh");
+  if(CONFIG.languages.includes(want)) return want;
+  try{ const saved = localStorage.getItem("wedo_lang"); if(CONFIG.languages.includes(saved)) return saved; }catch(e){}
+  return CONFIG.languages.includes(CONFIG.defaultLanguage) ? CONFIG.defaultLanguage : CONFIG.languages[0];
+}
+let LANG = pickLang();
+const T = () => TEXT[LANG];
+function fill(str, vars){ return String(str).replace(/\{(\w+)\}/g,(m,k)=> vars && vars[k]!==undefined ? vars[k] : ({name:CONFIG.coachName, brand:CONFIG.brand})[k] ?? m); }
+function tx(key, vars){ const v = T()[key] ?? TEXT.en[key] ?? ""; return fill(v, vars); }
+function pName(k, lang){ return (TEXT[lang||LANG].pillars[k]||TEXT.en.pillars[k])[0]; }
+function qText(id){ return Object.assign({}, TEXT.en.q[id], T().q[id]); }
+function setLang(l){
+  if(!CONFIG.languages.includes(l) || l===LANG) return;
+  LANG = l; try{ localStorage.setItem("wedo_lang", l); }catch(e){}
+  renderLanding(); if($("#quiz").classList.contains("open")) render();
+}
+function langSwitch(el){
+  if(CONFIG.languages.length < 2){ el.style.display="none"; return; }
+  el.innerHTML = CONFIG.languages.map(l=>`<button class="${l===LANG?'on':''}" onclick="setLang('${l}')">${LANG_LABEL[l]}</button>`).join("");
+}
+
+function send(type, extra){
+  if(!CONFIG.sheetUrl) return;
+  const body = JSON.stringify(Object.assign({type, source:SOURCE, language:LANG_LABEL[LANG]}, extra||{}));
+  try{ fetch(CONFIG.sheetUrl,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body}); }catch(e){}
+}
+function toast(html){ const t=$("#toast"); t.innerHTML=html; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1900); }
+
+/* ---------- hero ring ---------- */
+function heroRing(){
+  const C = 2*Math.PI*96, seg = C/4, gap = 14, fills=[.8,.55,.7,.6], cols=["#ffd21f","#e3121b","#ffd21f","#e3121b"];
+  let h = `<circle cx="120" cy="120" r="116" fill="none" stroke="#262626" stroke-width="1.5"/><circle cx="120" cy="120" r="74" fill="#141414"/>`;
+  for(let i=0;i<4;i++){
+    const rot = -90 + i*90 + (gap/C)*180;
+    h += `<circle cx="120" cy="120" r="96" fill="none" stroke="#242424" stroke-width="18" stroke-linecap="round" stroke-dasharray="${seg-gap} ${C}" transform="rotate(${rot} 120 120)"/>`;
+    h += `<circle cx="120" cy="120" r="96" fill="none" stroke="${cols[i]}" stroke-opacity=".9" stroke-width="18" stroke-linecap="round" stroke-dasharray="${(seg-gap)*fills[i]} ${C}" transform="rotate(${rot} 120 120)"/>`;
+  }
+  $("#heroRing").innerHTML = h;
+}
+
+/* ---------- landing ---------- */
+let landingBuilt = false;
+function renderLanding(){
+  document.documentElement.lang = LANG==="zh" ? "zh-Hans" : LANG;
+  document.querySelectorAll("[data-t]").forEach(e=> e.textContent = tx(e.dataset.t));
+  document.querySelectorAll("[data-h]").forEach(e=> e.innerHTML = tx(e.dataset.h));
+  langSwitch($("#lang1")); langSwitch($("#lang2"));
+  $("#brand").innerHTML = CONFIG.brand.replace(/^(\S+)/, "<span>$1</span>");
+  if(CONFIG.showPromo && T().promo){ $("#promo").innerHTML = T().promo; $("#promo").style.display="block"; } else $("#promo").style.display="none";
+  $("#chips").innerHTML = PILLAR_KEYS.map(k=>`<span class="chip">${PILLAR_ICON[k]} ${pName(k)}</span>`).join("");
+  $("#pillars").innerHTML = PILLAR_KEYS.map(k=>`<div class="card"><div class="ic">${PILLAR_ICON[k]}</div><h3>${pName(k)}</h3><p>${T().pillars[k][1]}</p></div>`).join("");
+  $("#storyTitle").textContent = tx("storyTitle");
+  $("#story").innerHTML = T().story.map(p=>p.startsWith("<div")?p:`<p>${p}</p>`).join("");
+  if(!landingBuilt){
+    heroRing();
+    if(CONFIG.resultsCount > 0){
+      let h=""; for(let i=1;i<=CONFIG.resultsCount;i++){ const n=String(i).padStart(2,"0");
+        h+=`<div class="photo ${i>CONFIG.resultsShownFirst?'hidden':''}"><img class="smart" data-img="${n}" data-dirs="img/results/,results/,img/," alt="Client result ${i}"></div>`; }
+      $("#results").innerHTML = h;
+    } else {
+      $("#results").innerHTML = [1,2,3].map(i=>`<div class="photo"><div class="ph">Client result ${i}<br>img/results/0${i}.jpg</div></div>`).join("");
+    }
+    document.querySelectorAll("img.smart").forEach(smartImg);
+    landingBuilt = true;
+  }
+  const more = CONFIG.resultsCount - CONFIG.resultsShownFirst;
+  if(CONFIG.resultsCount > 0 && more > 0 && document.querySelector(".results .hidden")){ $("#moreWrap").style.display=""; $("#moreBtn").textContent = tx("see_more",{n:more}); }
+  else $("#moreWrap").style.display="none";
+  $("#resultsNote").textContent = CONFIG.resultsCount > 0 ? tx("resultsNote") : "";
+  $("#faqList").innerHTML = T().faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+  const soc = [["Instagram",CONFIG.instagram],["TikTok",CONFIG.tiktok],["Threads",CONFIG.threads]].filter(s=>s[1]);
+  $("#socials").innerHTML = soc.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join("");
+  $("#foot").textContent = `© ${new Date().getFullYear()} ${CONFIG.brand} · Coach ${CONFIG.coachName}`;
+}
+function showMore(){ document.querySelectorAll(".results .hidden").forEach(e=>e.classList.remove("hidden")); $("#moreWrap").style.display="none"; }
+
+/* ---------- quiz ---------- */
+function openQuiz(){
+  $("#quiz").classList.add("open"); document.body.style.overflow="hidden";
+  if(step===0 && !Object.keys(answers).length) send("start");
+  render();
+}
+function closeQuiz(){ $("#quiz").classList.remove("open"); document.body.style.overflow=""; }
+
+function render(){
+  $("#quiz").scrollTop = 0;
+  if(phase==="q") return renderQ();
+  if(phase==="analysing") return renderAnalysing();
+  renderResult();
+}
+
+function renderQ(){
+  const Q = QUESTIONS[step], N = QUESTIONS.length, X = qText(Q.id);
+  $("#qtop").style.display = "";
+  $("#backBtn").style.visibility = step>0 ? "visible" : "hidden";
+  $("#progress").style.width = Math.round(step/N*100)+"%";
+  $("#qcount").textContent = tx("qcount",{i:step+1,n:N});
+  $("#qleft").textContent = (N-step)*7 > 60 ? tx("left2") : tx("left1");
+  let h = "";
+  if(step === Math.floor(N/2)) h += `<div class="banner">${tx("halfway",{n:N-step})}</div><br>`;
+  h += `<div class="qsec">${X.sec}</div><h2>${X.q}</h2>`;
+  h += X.help ? `<p class="qhelp">${X.help}</p>` : `<div style="height:16px"></div>`;
+  if(Q.type==="scale"){
+    h += `<div class="scale">`;
+    for(let n=1;n<=10;n++) h += `<button class="opt ${answers[Q.id]==n?'sel':''}" onclick="pick(${n})">${n}</button>`;
+    h += `</div><div class="scale-l"><span>${X.lo}</span><span>${X.hi}</span></div>`;
+  } else {
+    X.opts.forEach((label,i)=>{
+      h += `<button class="opt ${pickIdx[Q.id]===i?'sel':''}" onclick="pick(${i})"><span>${label}</span><span class="k">${i+1}</span></button>`; });
+  }
+  $("#qbody").innerHTML = h;
+}
+
+function pick(i){
+  if(busy) return; busy = true;
+  const Q = QUESTIONS[step];
+  if(Q.type==="scale") answers[Q.id] = i;
+  else { pickIdx[Q.id] = i; answers[Q.id] = TEXT.en.q[Q.id].opts[i]; }   // always saved in English
+  render();
+  if(!sentHalf && step >= Math.floor(QUESTIONS.length/2)){ sentHalf = true; send("halfway"); }
+  const next = QUESTIONS[step+1];
+  if(Q.pillar && (!next || next.pillar !== Q.pillar)) toast(tx("toast",{p:pName(Q.pillar), n:QUESTIONS.length-step-1}));
+  setTimeout(()=>{
+    busy = false;
+    if(step < QUESTIONS.length-1){ step++; render(); }
+    else { phase = "analysing"; render(); }
+  }, 220);
+}
+function back(){ if(phase==="q" && step>0){ step--; render(); } }
+
+function renderAnalysing(){
+  $("#qtop").style.display = "none";
+  const g = pickIdx.goal!==undefined ? qText("goal").opts[pickIdx.goal] : "";
+  const items = T().an_steps;
+  $("#qbody").innerHTML = `<div class="center" style="padding-top:30px">
+    <div class="qsec">${tx("an_eyebrow")}</div><h2>${tx("an_h2")}</h2>
+    <p class="qhelp">${tx("an_p",{g})}</p></div>
+    <div class="steps">${items.map((t,i)=>`<div class="step" id="st${i}"><span class="dot"></span>${t}</div>`).join("")}</div>`;
+  items.forEach((_,i)=>{
+    setTimeout(()=>{ const e=$("#st"+i); if(e) e.className="step on"; }, i*700);
+    setTimeout(()=>{ const e=$("#st"+i); if(e){ e.className="step done"; e.querySelector(".dot").textContent="✓"; } }, i*700+650);
+  });
+  setTimeout(()=>{ if(phase==="analysing"){ phase="result"; render(); } }, items.length*700+400);
+}
+
+function scores(){
+  const tot = {}, max = {};
+  QUESTIONS.forEach(Q=>{ if(!Q.pillar) return;
+    max[Q.pillar]=(max[Q.pillar]||0)+3;
+    tot[Q.pillar]=(tot[Q.pillar]||0)+(pickIdx[Q.id]!==undefined ? Q.pts[pickIdx[Q.id]] : 0); });
+  const pct = {}; Object.keys(max).forEach(k=>pct[k]=Math.round(tot[k]/max[k]*100));
+  const weakest = PILLAR_KEYS.reduce((a,b)=> pct[b] < pct[a] ? b : a);
+  const overall = Math.round(Object.values(pct).reduce((a,b)=>a+b,0)/Object.keys(pct).length);
+  return {pct, weakest, overall};
+}
+function statusOf(n){ return n>=70 ? tx("st_good") : n>=40 ? tx("st_mid") : tx("st_bad"); }
+const barColor = p => p>=67 ? "var(--good)" : p>=40 ? "var(--mid)" : "var(--bad)";
+function ringHTML(n){
+  const C = 2*Math.PI*52;
+  return `<div class="score-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="#f0ece6" stroke-width="10"/>
+    <circle id="scoreArc" cx="60" cy="60" r="52" fill="none" stroke="var(--red)" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 ${C}" style="transition:stroke-dasharray 1s"/></svg><b>${n}</b></div>`;
+}
+function barsHTML(s){
+  return PILLAR_KEYS.map(k=>`
+    <div class="score"><div class="score-top"><span>${PILLAR_ICON[k]} ${pName(k)}</span><span>${s.pct[k]}%</span></div>
+    <div class="score-bar"><i data-w="${s.pct[k]}" style="background:${barColor(s.pct[k])}"></i></div></div>`).join("");
+}
+function offerFor(){ const local = pickIdx.location === 0; return { name: tx(local?"offerLocal":"offerOnline"), desc: tx(local?"offerLocalDesc":"offerOnlineDesc"), en: TEXT.en[local?"offerLocal":"offerOnline"] }; }
+
+function renderResult(){
+  $("#qtop").style.display = "none";
+  const s = scores(), R = T().results[s.weakest];
+  let h = `<div style="display:flex;justify-content:flex-end;margin-bottom:12px"><div class="lang qlang" id="lang3"></div></div>
+    <div class="rcard">
+    <div class="qsec">${unlocked ? tx("r_named",{name:contact.name}) : tx("r_done")}</div>
+    ${ringHTML(s.overall)}
+    <h2 style="margin:6px 0 4px">${tx("r_title")}</h2>
+    <span class="status">${statusOf(s.overall)}</span>
+    <div class="weak"><small>${tx("weak_small")}</small><b>${PILLAR_ICON[s.weakest]} ${pName(s.weakest)}</b></div>`;
+
+  if(!unlocked){
+    const codeOpts = COUNTRY_CODES.map(c=>`<option value="${c[1]}" ${contact.code===c[1]?'selected':''}>${c[0]==="other"?tx("other"):c[0]}</option>`).join("");
+    h += `<div class="locked"><div class="inner">${barsHTML({pct:{food:62,move:35,recovery:80,mindset:48}})}
+        <p style="margin-top:10px">${R.body}</p></div>
+        <div class="over"><b>${tx("lock_b")}</b><span>${tx("lock_s")}</span></div></div>
+      <div class="form">
+        <div class="field"><label>${tx("f_name")}</label><input id="fName" autocomplete="given-name" placeholder="${tx("f_name_ph")}" value="${contact.name||''}"></div>
+        <div class="field"><label>${tx("f_wa")}</label>
+          <div class="phone"><select id="fCode">${codeOpts}</select><input id="fWa" type="tel" autocomplete="tel-national" placeholder="9123 4567" value="${contact.num||''}"></div></div>
+        <div class="field"><label>${tx("f_email")} <span style="color:#999;font-weight:400">${tx("optional")}</span></label><input id="fEmail" type="email" autocomplete="email" placeholder="you@example.com" value="${contact.email||''}"></div>
+        <label class="consent"><input type="checkbox" id="fConsent" ${contact.ok?'checked':''}><span>${tx("consent")}</span></label>
+        <div class="err" id="fErr"></div>
+        <button class="btn block" onclick="submitContact()">${tx("submit")}</button>
+        <p class="qhelp" style="text-align:center;margin:14px 0 0;font-size:14.5px">${tx("coach_wa")}</p>
+        <p class="privacy">${tx("privacy")}</p>
+      </div></div>`;
+    $("#qbody").innerHTML = h; langSwitch($("#lang3"));
+    ["fName","fWa","fEmail","fCode","fConsent"].forEach(id=>$("#"+id).addEventListener("input",keepForm));
+    animate(s, false);
+    return;
+  }
+
+  const hot = qualifies(), O = offerFor();
+  const bookBtn = CONFIG.calendlyUrl
+    ? `<button class="btn" onclick="showCalendly()">${tx("book",{offer:O.name})}</button>`
+    : `<a class="btn" href="${waLink(s)}" target="_blank" rel="noopener" onclick="send('book_click',{name:contact.name,whatsapp:contact.whatsapp})">${tx("book",{offer:O.name})}</a>`;
+  const waBtn = (CONFIG.whatsapp && CONFIG.calendlyUrl)
+    ? `<a class="btn wa" href="${waLink(s)}" target="_blank" rel="noopener" onclick="send('book_click',{name:contact.name,whatsapp:contact.whatsapp})">${tx("wa_me")}</a>` : "";
+
+  h += `<div style="text-align:left;margin-top:22px">${barsHTML(s)}</div>
+    <div class="rhead"><h3>${tx("why_stuck")}</h3><p>${R.body}</p></div>
+    <div class="tips"><h3>${tx("tips_h")}</h3><ul>${R.tips.map(t=>`<li>${t}</li>`).join("")}</ul></div>
+    <div class="offer">
+      <div class="eyebrow">${hot ? tx("fit_yes") : tx("fit_later")}</div>
+      <h3>${hot ? tx("claim",{offer:O.name}) : tx("want_help")}</h3>
+      <p>${hot ? O.desc : tx("later_p",{offer:O.name})}</p>
+      <div class="btns">${bookBtn}${waBtn}</div><div id="calendly"></div>
+    </div>
+    <p style="text-align:center;margin-top:22px"><button class="qbtn" onclick="restart()">${tx("retake")}</button></p></div>`;
+  $("#qbody").innerHTML = h; langSwitch($("#lang3"));
+  animate(s, true);
+  if(hot && CONFIG.calendlyUrl) setTimeout(showCalendly, 500);
+}
+function keepForm(){ contact.name=$("#fName").value; contact.num=$("#fWa").value; contact.email=$("#fEmail").value; contact.code=$("#fCode").value; contact.ok=$("#fConsent").checked; }
+
+function animate(s, bars){
+  requestAnimationFrame(()=>setTimeout(()=>{
+    const C = 2*Math.PI*52, a = $("#scoreArc"); if(a) a.setAttribute("stroke-dasharray", `${C*s.overall/100} ${C}`);
+    document.querySelectorAll(bars ? ".score-bar i" : ".locked .score-bar i").forEach(i=>i.style.width=i.dataset.w+"%");
+  },80));
+}
+
+function submitContact(){
+  const name = $("#fName").value.trim(), code = $("#fCode").value, num = $("#fWa").value.replace(/[^\d+]/g,""),
+        email = $("#fEmail").value.trim(), ok = $("#fConsent").checked, err = $("#fErr");
+  const digits = num.replace(/\D/g,"");
+  let msg = "";
+  if(!name) msg = tx("e_name");
+  else if(digits.length < 7) msg = tx("e_wa");
+  else if(email && !/^\S+@\S+\.\S+$/.test(email)) msg = tx("e_email");
+  else if(!ok) msg = tx("e_consent");
+  if(msg){ err.textContent = msg; err.style.display = "block"; return; }
+  const full = num.startsWith("+") ? num : (code ? "+" + code + " " + digits : digits);
+  contact = {name, whatsapp: full, email};
+  const s = scores();
+  send("lead", Object.assign({}, contact, answers, {
+    hot: qualifies()?"YES":"no", weakest: pName(s.weakest,"en"), overall: s.overall,
+    foodPct:s.pct.food, movePct:s.pct.move, recoveryPct:s.pct.recovery, mindsetPct:s.pct.mindset, consent:"yes" }));
+  unlocked = true; render();
+}
+
+function summaryText(s){
+  return `Fat-Loss Score: ${s.overall}/100 | Weakest pillar: ${pName(s.weakest,"en")} | Language: ${LANG_LABEL[LANG]}\n`+
+    `Nutrition ${s.pct.food}%, Movement ${s.pct.move}%, Sleep & Stress ${s.pct.recovery}%, Mindset ${s.pct.mindset}%\n`+
+    `Goal: ${answers.goal} | Tried: ${answers.past}\nLocation: ${answers.location} | Start: ${answers.start} | Commitment: ${answers.commit}/10 | Invest: ${answers.invest}\n`+
+    `WhatsApp: ${contact.whatsapp}`;
+}
+function waLink(s){
+  const msg = tx("wa_msg",{coach:CONFIG.coachName, name:contact.name, score:s.overall, pillar:pName(s.weakest), offer:offerFor().name});
+  return `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+}
+
+function showCalendly(){
+  const box = $("#calendly"); if(!box || box.dataset.on) return;
+  if(!window.Calendly){ setTimeout(showCalendly, 300); return; }
+  box.dataset.on = 1; box.style.display = "block";
+  send("book_click",{name:contact.name,whatsapp:contact.whatsapp});
+  Calendly.initInlineWidget({
+    url: CONFIG.calendlyUrl + (CONFIG.calendlyUrl.includes("?")?"&":"?") + "hide_gdpr_banner=1",
+    parentElement: box,
+    prefill: { name: contact.name, email: contact.email || "", customAnswers: { a1: summaryText(scores()) } }
+  });
+  box.scrollIntoView({behavior:"smooth", block:"start"});
+}
+window.addEventListener("message", e=>{
+  if(e.data && e.data.event === "calendly.event_scheduled"){
+    send("booked",{name:contact.name,whatsapp:contact.whatsapp});
+    const box = $("#calendly");
+    if(box) box.insertAdjacentHTML("afterend", `<div class="done"><h3>${tx("booked_h")}</h3><p>${tx("booked_p",{name:contact.name})}</p></div>`);
+  }
+});
+document.addEventListener("keydown", e=>{
+  if(!$("#quiz").classList.contains("open") || phase!=="q" || e.target.tagName==="INPUT") return;
+  const Q = QUESTIONS[step], n = parseInt(e.key,10);
+  if(Q.type!=="scale" && n>=1 && n<=qText(Q.id).opts.length) pick(n-1);
+});
+
+function restart(){ answers = {}; pickIdx = {}; step = 0; sentHalf = false; phase = "q"; unlocked = false; contact = {}; render(); }
+
+renderLanding();
+if(params.get("quiz")==="1") openQuiz();
+</script>
+</body>
+</html>
