@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Day 5 · Client results</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.slides{position:relative;width:468px;height:585px}
+.sl{position:absolute;inset:0;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6);
+  animation:slIn .45s var(--ease) var(--d) both, slOut .35s ease-in calc(var(--d) + 1.85s) forwards}
+.sl img{width:100%;height:100%;object-fit:cover;display:block;animation:kb 2.4s linear var(--d) both}
+@keyframes slIn{from{opacity:0;transform:translateX(120px) rotate(4deg) scale(.9)}to{opacity:1;transform:none}}
+@keyframes slOut{to{opacity:0;transform:translateX(-120px) rotate(-4deg) scale(.9)}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.06)}}
+.sl:last-child{animation:slIn .45s var(--ease) var(--d) both}
+.note{font:500 12px/1.4 Poppins;opacity:.6;margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.chip{font:800 18px/1 Poppins;padding:12px 16px;border-radius:99px;background:#1c1c1c;border:1px solid #333}
+</style></head>
+<body><div class="stage">
+  <div class="brand"><span class="bars"><i></i><i></i><i></i></span>Coach Erica</div>
+
+  <section class="scene" style="--s:0s;--e:3.6s">
+    <div class="h l up" style="--d:.1s">They thought</div>
+    <div class="h l up" style="--d:.3s">it was</div>
+    <div class="h xl slam" style="--d:.8s"><span class="hlr">too late</span></div>
+    <div class="h l up" style="--d:1.6s">too.</div>
+  </section>
+
+  <div class="wipe" style="--d:3.25s"><i></i><i></i><i></i></div>
+
+  <section class="scene" style="--s:3.6s;--e:16.6s">
+    <div class="slides">
+      <div class="sl" style="--d:3.7s"><img src="../img/results/01.jpg"></div>
+      <div class="sl" style="--d:5.8s"><img src="../img/results/02.jpg"></div>
+      <div class="sl" style="--d:7.9s"><img src="../img/results/05.jpg"></div>
+      <div class="sl" style="--d:10s"><img src="../img/results/07.jpg"></div>
+      <div class="sl" style="--d:12.1s"><img src="../img/results/08.jpg"></div>
+      <div class="sl" style="--d:14.2s"><img src="../img/results/09.jpg"></div>
+    </div>
+    <div class="note fade" style="--d:3.9s">Results are not typical. Individual results vary. Shared with each client's permission.</div>
+  </section>
+
+  <section class="scene" style="--s:16.6s;--e:21s">
+    <div class="kick up" style="--d:16.7s">What they had in common</div>
+    <div class="gap2"></div>
+    <div class="chips">
+      <span class="chip pop" style="--d:16.9s">Busy jobs 💼</span>
+      <span class="chip pop" style="--d:17.1s">Families 👨‍👩‍👧</span>
+      <span class="chip pop" style="--d:17.3s">Tried everything 😮‍💨</span>
+    </div>
+    <div class="gap2"></div>
+    <div class="h m up" style="--d:18s">What changed?</div>
+    <div class="h m up" style="--d:18.3s"><span class="hl">Structure + a coach</span></div>
+    <div class="h m up" style="--d:18.5s"><span class="hl">who checks in.</span></div>
+  </section>
+
+  <section class="scene" style="--s:21s;--e:99s">
+    <div class="h l up" style="--d:21.1s">Your turn?</div>
+    <div class="gap2"></div>
+    <div class="pop" style="--d:21.6s"><div class="cta red pulse" style="--d:22.1s">DM me "CHECK" 💬</div></div>
+    <div class="gap2"></div>
+    <div class="p sm fade dim" style="--d:22.3s">I'll send you my free 2-minute Fat-Loss Check</div>
+  </section>
+</div>
+<script>window.DURATION = 25;</script>
+</body></html>

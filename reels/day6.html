@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Day 6 · Monday restart cycle</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.loop{position:relative;width:500px;height:470px}
+.ring{position:absolute;inset:60px;border:4px dashed #3a3a3a;border-radius:50%}
+.arrow{position:absolute;inset:60px;animation:spin 8s linear 3.6s infinite}
+.arrow::after{content:"";position:absolute;top:-11px;left:50%;width:18px;height:18px;border-radius:50%;background:var(--yellow);transform:translateX(-50%);box-shadow:0 0 18px var(--yellow)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.node{position:absolute;width:148px;padding:12px 10px;border-radius:16px;background:#1a1a1a;border:2px solid #2c2c2c;text-align:center}
+.node b{display:block;font:400 22px/1 Anton;color:var(--yellow);letter-spacing:.05em}
+.node span{display:block;font:800 15px/1.25 Poppins;margin-top:4px}
+.node .emoji{font-size:30px;margin-top:4px}
+.n1{left:176px;top:0}.n2{right:0;top:170px}.n3{left:176px;bottom:0}.n4{left:0;top:170px}
+.node>div{animation:lit 8s linear var(--h) infinite backwards}
+@keyframes lit{0%,74.9%{opacity:.35}75%,100%{opacity:1}}
+.mid{position:absolute;inset:0;display:grid;place-items:center;font:400 28px/1.1 Anton;text-transform:uppercase}
+.rule{font:400 92px/1.1 Anton;text-transform:uppercase}
+</style></head>
+<body><div class="stage">
+  <div class="brand"><span class="bars"><i></i><i></i><i></i></span>Coach Erica</div>
+
+  <section class="scene" style="--s:0s;--e:3.4s">
+    <div class="emoji pop" style="--d:0s;font-size:90px">🔁</div>
+    <div class="gap"></div>
+    <div class="h l up" style="--d:.3s">Stuck in the</div>
+    <div class="h xl up" style="--d:.5s"><span class="hl">Monday</span></div>
+    <div class="h l up" style="--d:.7s">restart cycle?</div>
+  </section>
+
+  <section class="scene" style="--s:3.4s;--e:12.6s">
+    <div class="loop pop" style="--d:3.4s">
+      <div class="ring"></div><div class="arrow"></div>
+      <div class="mid"><div>Sound<br><span class="y">familiar?</span></div></div>
+      <div class="node n1 pop" style="--d:3.6s"><div style="--h:-2.4s"><b>Monday</b><span>Starting strong</span><div class="emoji">💪</div></div></div>
+      <div class="node n2 pop" style="--d:3.8s"><div style="--h:-.4s"><b>Wednesday</b><span>One "bad" meal</span><div class="emoji">🍰</div></div></div>
+      <div class="node n3 pop" style="--d:4s"><div style="--h:1.6s"><b>Thursday</b><span>"Ruined it already"</span><div class="emoji">😩</div></div></div>
+      <div class="node n4 pop" style="--d:4.2s"><div style="--h:3.6s"><b>Weekend</b><span>"Start again Monday"</span><div class="emoji">🍕</div></div></div>
+    </div>
+  </section>
+
+  <div class="wipe" style="--d:12.25s"><i></i><i></i><i></i></div>
+
+  <section class="scene" style="--s:12.6s;--e:17.4s">
+    <div class="kick up" style="--d:12.7s">Break it with one rule</div>
+    <div class="gap2"></div>
+    <div class="rule slam" style="--d:13s">Never</div>
+    <div class="rule slam" style="--d:13.4s"><span class="hl">miss twice</span></div>
+    <div class="gap2"></div>
+    <div class="p up" style="--d:14.4s">One off meal is a moment, not a failure.<br>Just make the <span class="y">next one</span> a good one.</div>
+  </section>
+
+  <section class="scene" style="--s:17.4s;--e:99s">
+    <div class="emoji pop" style="--d:17.5s;font-size:96px">🙋‍♀️</div>
+    <div class="gap"></div>
+    <div class="h l up" style="--d:17.7s">Is this <span class="hl">you?</span></div>
+    <div class="gap2"></div>
+    <div class="pop" style="--d:18.4s"><div class="cta pulse" style="--d:18.9s">Comment "ME" 👇</div></div>
+    <div class="gap2"></div>
+    <div class="p sm fade dim" style="--d:19.2s">You're not alone. Most women I coach<br>started right here.</div>
+  </section>
+</div>
+<script>window.DURATION = 22;</script>
+</body></html>

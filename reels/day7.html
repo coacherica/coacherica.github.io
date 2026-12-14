@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Day 7 · 4 pillars</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.tbl{position:relative;width:440px;height:330px;margin-top:10px}
+.top{position:absolute;left:10px;right:10px;top:40px;height:34px;border-radius:10px;background:var(--yellow);display:grid;place-items:center;
+  font:400 20px/1 Anton;color:#000;letter-spacing:.1em;transform-origin:50% 100%;
+  animation:pop .5s var(--pop) 4.4s both, wob 1.4s ease-in-out 8.6s 3 alternate}
+@keyframes wob{0%{transform:rotate(0)}100%{transform:rotate(4deg) translateY(6px)}}
+.legs{position:absolute;left:20px;right:20px;top:74px;display:flex;justify-content:space-between}
+.leg{width:92px;text-align:center}
+.leg i{display:block;margin:0 auto;width:22px;height:190px;background:#fff;border-radius:0 0 6px 6px;transform-origin:top;animation:legIn .4s var(--ease) var(--d) both}
+@keyframes legIn{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.leg.short i{animation:legIn .4s var(--ease) var(--d) both, shrink .6s var(--ease) 8s forwards;background:var(--red)}
+@keyframes shrink{to{transform:scaleY(.6)}}
+.leg span{display:block;margin-top:10px;font:800 13px/1.2 Poppins;animation:sIn .3s linear var(--d) both}
+.leg .emoji{font-size:26px;margin-top:6px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.pc{background:#181818;border:1px solid #2a2a2a;border-radius:18px;padding:16px;text-align:left}
+.pc .emoji{font-size:34px}
+.pc b{display:block;font:400 26px/1.1 Anton;text-transform:uppercase;margin-top:6px}
+.pc small{display:block;font:500 14px/1.35 Poppins;opacity:.75;margin-top:4px}
+.ticks{display:flex;gap:16px;justify-content:center;font:700 16px/1 Poppins;opacity:.85}
+</style></head>
+<body><div class="stage">
+  <div class="brand"><span class="bars"><i></i><i></i><i></i></span>Coach Erica</div>
+
+  <section class="scene" style="--s:0s;--e:3.8s">
+    <div class="p up" style="--d:.1s">Eating clean. Working out.</div>
+    <div class="gap"></div>
+    <div class="h l up" style="--d:.5s">And the weight</div>
+    <div class="h xl slam" style="--d:1s"><span class="hlr">still won't</span></div>
+    <div class="h xl slam" style="--d:1.25s"><span class="hlr">move?</span></div>
+  </section>
+
+  <section class="scene" style="--s:3.8s;--e:11.6s">
+    <div class="h m up" style="--d:3.9s">Fat loss stands on</div>
+    <div class="h l up" style="--d:4.1s"><span class="hl">4 pillars</span></div>
+    <div class="tbl">
+      <div class="top">Your results</div>
+      <div class="legs">
+        <div class="leg" style="--d:5s"><i></i><span>Nutrition</span><div class="emoji">🥗</div></div>
+        <div class="leg" style="--d:5.4s"><i></i><span>Movement</span><div class="emoji">🏋️‍♀️</div></div>
+        <div class="leg short" style="--d:5.8s"><i></i><span>Sleep &amp; Stress</span><div class="emoji">😴</div></div>
+        <div class="leg" style="--d:6.2s"><i></i><span>Mindset</span><div class="emoji">🧠</div></div>
+      </div>
+    </div>
+    <div class="p up" style="--d:8.6s;margin-top:34px">One weak pillar and the whole<br>thing <span class="y">wobbles.</span></div>
+  </section>
+
+  <div class="wipe" style="--d:11.25s"><i></i><i></i><i></i></div>
+
+  <section class="scene" style="--s:11.6s;--e:17.4s">
+    <div class="kick up" style="--d:11.7s">Most women only work on one</div>
+    <div class="gap2"></div>
+    <div class="grid">
+      <div class="pc pop" style="--d:12s"><span class="emoji">🥗</span><b>Nutrition</b><small>Structure, not dieting.</small></div>
+      <div class="pc pop" style="--d:12.5s"><span class="emoji">🏋️‍♀️</span><b>Movement</b><small>Strength + steps, not endless cardio.</small></div>
+      <div class="pc pop" style="--d:13s"><span class="emoji">😴</span><b>Sleep &amp; Stress</b><small>Tired and stressed makes it uphill.</small></div>
+      <div class="pc pop" style="--d:13.5s"><span class="emoji">🧠</span><b>Mindset</b><small>Why you start strong, then fall off.</small></div>
+    </div>
+  </section>
+
+  <section class="scene" style="--s:17.4s;--e:99s">
+    <div class="h l up" style="--d:17.5s">Which one is</div>
+    <div class="h xl up" style="--d:17.7s"><span class="hl">holding you</span></div>
+    <div class="h xl up" style="--d:17.9s"><span class="hl">back?</span></div>
+    <div class="gap2"></div>
+    <div class="p up" style="--d:18.6s">Take my free 2-minute Fat-Loss Check</div>
+    <div class="gap"></div>
+    <div class="ticks fade" style="--d:19s"><span>✓ Free</span><span>✓ 16 taps</span><span>✓ Instant score</span></div>
+    <div class="gap2"></div>
+    <div class="pop" style="--d:19.6s"><div class="cta pulse" style="--d:20.1s">Link in bio 👆</div></div>
+  </section>
+</div>
+<script>window.DURATION = 24;</script>
+</body></html>
