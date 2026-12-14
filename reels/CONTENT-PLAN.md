@@ -166,6 +166,45 @@ Day 6 goes out on Sunday on purpose: that's the night people plan to "start agai
 
 ---
 
+## Voiceover scripts (Days 2, 5 and 7)
+Each line is timed to start when its scene appears. "/" means a short pause. Speak at a relaxed pace, like you're talking to one client.
+Put the music at about 10–20% under your voice.
+
+### Day 2 · My story (25 sec, warm and honest)
+| Time | Say |
+|---|---|
+| 0:00 | "In school, I was the heaviest girl on the climbing team." |
+| 0:04 | "I laughed it off. / But honestly? It really hurt my confidence." |
+| 0:08 | "Eleven years ago, I walked into a gym with zero plan. / First five kilos. / Then coaching. / Now? I compete in streetlifting." |
+| 0:16 | "No crash diets. No two-hour workouts. / Just the right structure." |
+| 0:20 | "A hundred-plus women later, I can tell you this: / it's not too late." |
+
+### Day 5 · Client results (25 sec, proud and calm)
+| Time | Say |
+|---|---|
+| 0:00 | "Every one of these women thought it was too late." |
+| 0:04 | "Busy jobs. Kids. / Keto, fasting, slimming centres, they'd tried it all. / And they all told me the same thing: 'Erica, my body just doesn't work like that.'" |
+| 0:12 | *(pause and let the last 2 photos breathe)* |
+| 0:17 | "What changed wasn't a magic diet. / It was structure, and someone checking in every week." |
+| 0:21 | "If that's what you've been missing, / DM me 'CHECK'." |
+
+Keep the "results not typical" note on screen and in the caption. Don't add numbers (kilos lost and so on) to the voiceover.
+
+### Day 7 · Which pillar? (24 sec, direct and encouraging)
+| Time | Say |
+|---|---|
+| 0:00 | "Eating clean, working out, and the scale still won't move?" |
+| 0:04 | "Here's why. / Fat loss stands on four pillars. / If even one is weak, like your sleep, / the whole thing wobbles." |
+| 0:12 | "Food. Movement. Sleep and stress. Mindset. / Most women only ever work on one." |
+| 0:17 | "So which one's holding you back? / Take my free two-minute check. / Link's in my bio." |
+
+**Recording tips**
+- In Instagram: open the reel in the editor, tap the mic (Voiceover), and record while the video plays, so you can see when each scene comes up.
+- Do 2 or 3 takes and keep the most natural one, not the most perfect one.
+- If a line feels rushed, drop the words in brackets or anything after a "/". The text on screen already covers it.
+
+---
+
 ## Editing or re-rendering a reel
 Each reel is a web page (`day1.html` … `day7.html`). Change the words in the page, then run:
 
