@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Day 2A · My story (journey)</title>
+<link rel="stylesheet" href="base.css">
+<style>
+.hero{width:300px;height:400px;margin-bottom:26px}
+.hero img{object-position:50% 20%}
+.tl{position:relative;width:100%;text-align:left;padding-left:44px;display:flex;flex-direction:column;gap:18px}
+.tl::before{content:"";position:absolute;left:14px;top:10px;bottom:10px;width:4px;background:#333}
+.tl .line{position:absolute;left:14px;top:10px;width:4px;height:calc(100% - 20px);background:var(--yellow);transform-origin:top;transform:scaleY(0);animation:grow 5.6s linear 8s forwards}
+@keyframes grow{to{transform:scaleY(1)}}
+.st{position:relative}
+.st::before{content:"";position:absolute;left:-39px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 5px #0a0a0a}
+.st b{display:block;font:400 30px/1.1 Anton;text-transform:uppercase}
+.st>span{font:500 16px/1.35 Poppins;opacity:.75}
+.ba{display:flex;gap:14px;width:100%}
+.ba .photo{flex:1;height:380px;position:relative}
+.ba .tag{position:absolute;left:12px;top:12px;font:800 13px/1 Poppins;letter-spacing:.15em;padding:7px 10px;border-radius:6px;background:#000;color:#fff}
+.ba .tag.y{background:var(--yellow);color:#000}
+.big{font:400 150px/1 Anton;color:var(--yellow)}
+</style></head>
+<body><div class="stage">
+  <div class="brand"><span class="bars"><i></i><i></i><i></i></span>Coach Erica</div>
+
+  <section class="scene" style="--s:0s;--e:4s">
+    <div class="photo hero pop" style="--d:0s"><img src="../img/results/me-before.jpg.jpeg"></div>
+    <div class="h m up" style="--d:.4s">I was the <span class="hl">heaviest girl</span></div>
+    <div class="h m up" style="--d:.65s">on the climbing team</div>
+  </section>
+
+  <section class="scene" style="--s:4s;--e:7.8s">
+    <div class="emoji pop" style="--d:4.1s;font-size:90px">🧗‍♀️</div>
+    <div class="gap"></div>
+    <div class="h l up" style="--d:4.3s">It messed with</div>
+    <div class="h l up" style="--d:4.5s">my <span class="hlr">confidence</span></div>
+    <div class="gap"></div>
+    <div class="p up dim" style="--d:5.3s">more than I let anyone see.</div>
+  </section>
+
+  <div class="wipe" style="--d:7.45s"><i></i><i></i><i></i></div>
+
+  <section class="scene" style="--s:7.8s;--e:15.6s">
+    <div class="kick up" style="--d:7.9s">What changed</div>
+    <div class="gap2"></div>
+    <div class="tl"><div class="line"></div>
+      <div class="st left" style="--d:8.1s"><b>11 years ago</b><span>Walked into a Fitclub as a member. No plan.</span></div>
+      <div class="st left" style="--d:9.4s"><b>Fell in love with <span class="y">lifting</span></b><span>Strength changed how I saw myself.</span></div>
+      <div class="st left" style="--d:10.7s"><b>Junior coach</b><span>I wanted to help women like me.</span></div>
+      <div class="st left" style="--d:12s"><b>Co-founded the club</b><span>The same club I walked into.</span></div>
+      <div class="st left" style="--d:13.3s"><b>Now: <span class="y">streetlifting</span></b><span>Competing. Me. The "heavy girl".</span></div>
+    </div>
+  </section>
+
+  <section class="scene" style="--s:15.6s;--e:20s">
+    <div class="photo pop" style="--d:15.7s;width:360px;height:360px;position:relative"><img src="../coach.jpg.jpeg" style="object-position:35% 50%"></div>
+    <div class="gap2"></div>
+    <div class="h m up" style="--d:16.4s">Today I coach women</div>
+    <div class="h m up" style="--d:16.6s">who feel <span class="hl">how I felt.</span></div>
+    <div class="gap"></div>
+    <div class="p up dim" style="--d:17.4s">Still training. Still learning. Every week.</div>
+  </section>
+
+  <section class="scene" style="--s:20s;--e:99s">
+    <div class="big pop" style="--d:20.1s"><span id="n">0</span>+</div>
+    <div class="h s up" style="--d:20.4s">busy working women coached</div>
+    <div class="gap2"></div>
+    <div class="h l up" style="--d:21.6s">It's <span class="hl">not</span> too late.</div>
+    <div class="gap2"></div>
+    <div class="pop" style="--d:22.4s"><div class="cta red pulse" style="--d:22.9s">Follow for the real stuff</div></div>
+  </section>
+</div>
+<script>
+window.DURATION = 25.5;
+const n = document.getElementById('n');
+window.onFrame = t => { const k = Math.min(1, Math.max(0, (t - 20.2) / 1.2)); n.textContent = Math.round(100 * (1 - Math.pow(1 - k, 3))); };
+</script>
+</body></html>
