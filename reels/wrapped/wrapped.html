@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>My 2026 Wrapped</title>
+<style>
+@font-face{font-family:Anton;src:url(../fonts/anton-latin-400-normal.woff2)}
+@font-face{font-family:Play;src:url(../fonts/playfair-display-latin-400-italic.woff2);font-style:italic;font-weight:400}
+@font-face{font-family:Play;src:url(../fonts/playfair-display-latin-700-italic.woff2);font-style:italic;font-weight:700}
+@font-face{font-family:Pop;src:url(../fonts/poppins-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Pop;src:url(../fonts/poppins-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Pop;src:url(../fonts/poppins-latin-800-normal.woff2);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:540px;height:960px;overflow:hidden;background:transparent}
+body{color:#fff;font-family:Pop,'Noto Color Emoji',sans-serif;-webkit-font-smoothing:antialiased}
+.e{font-family:'Noto Color Emoji'}
+.top{position:absolute;left:0;right:0;top:0;height:150px;background:linear-gradient(to bottom,rgba(10,6,4,.55),rgba(10,6,4,0))}
+.shade{position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(to bottom,rgba(10,6,4,0),rgba(10,6,4,.45) 45%,rgba(10,6,4,.7))}
+.dim{position:absolute;inset:0;background:rgba(10,6,4,.42);opacity:0}
+.logo{position:absolute;top:44px;left:24px;height:28px}
+.tag{position:absolute;top:50px;right:24px;font:800 12px/1 Pop;letter-spacing:.14em;color:#ffd21f}
+#bars{position:absolute;top:22px;left:20px;right:20px;display:flex;gap:4px}
+#bars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.3);overflow:hidden;position:relative}
+#bars i b{position:absolute;inset:0;background:#fff;transform-origin:left;transform:scaleX(0)}
+.x{position:absolute;opacity:0}
+.card{left:50%;top:500px;width:430px;margin-left:-215px;padding:16px 22px 20px;border-radius:20px;text-align:center;box-shadow:0 14px 34px rgba(0,0,0,.4);transform:rotate(var(--r,-2deg))}
+.num{font:400 148px/.98 Anton,sans-serif;letter-spacing:.01em}
+.num.m{font-size:96px;line-height:1.05}
+.lab{font:800 29px/1.12 Pop;margin-top:4px}
+.sub{font:500 18px/1.3 Pop;margin-top:8px;opacity:.9}
+.red{background:#e3121b;color:#fff}.yel{background:#ffd21f;color:#0a0a0a}.blk{background:#0a0a0a;color:#ffd21f}
+.pnk{background:#ff4f9a;color:#fff}.crm{background:#fff4dc;color:#e3121b}
+.chip{left:0;right:0;top:300px;text-align:center}
+.chip span{display:inline-block;background:rgba(10,10,10,.78);color:#fff;font:800 20px/1 Pop;letter-spacing:.06em;padding:11px 18px;border-radius:40px}
+#intro{left:0;right:0;top:300px;text-align:center}
+#intro .a{font:700 italic 46px/1 Play,serif;color:#fff4dc}
+#intro .b{font:400 196px/.95 Anton;color:#ffd21f;margin-top:6px}
+#intro .c{font:400 66px/1 Anton;letter-spacing:.12em;color:#fff;margin-top:4px}
+#stamp{left:50%;top:330px;width:330px;margin-left:-165px;text-align:center;font:400 52px/1 Anton;letter-spacing:.06em;color:#fff;background:#e3121b;border:4px solid #fff;border-radius:12px;padding:10px 0;transform:rotate(-6deg);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+#load{left:50%;top:300px;width:300px;margin-left:-150px;background:rgba(10,10,10,.8);border-radius:16px;padding:12px 16px;font:800 17px/1.2 Pop;text-align:left}
+#load .bar{height:8px;border-radius:5px;background:rgba(255,255,255,.25);margin-top:9px;overflow:hidden}
+#load .bar b{display:block;height:100%;width:100%;background:#ffd21f;transform-origin:left;transform:scaleX(0)}
+.genre .k{font:800 17px/1 Pop;letter-spacing:.3em}
+.genre .g{font:400 60px/1.05 Anton;margin-top:10px;color:#fff}
+#zh{left:0;right:0;top:390px;text-align:center;text-shadow:0 3px 22px rgba(0,0,0,.6)}
+#zh .z{font:400 50px/1.2 'WenQuanYi Zen Hei',sans-serif;letter-spacing:.08em}
+#zh .en{font:400 italic 30px/1.2 Play,serif;margin-top:12px;color:#fff4dc}
+#thx{left:0;right:0;top:370px;text-align:center;white-space:nowrap;font:700 italic 52px/1.05 Play,serif;color:#fff4dc;text-shadow:0 3px 22px rgba(0,0,0,.5)}
+#ask{left:50%;top:470px;width:420px;margin-left:-210px;text-align:center;background:#ffd21f;color:#0a0a0a;font:800 25px/1.25 Pop;border-radius:22px;padding:16px 20px;transform:rotate(-2deg);box-shadow:0 12px 30px rgba(0,0,0,.35)}
+#handle{left:0;right:0;top:600px;text-align:center;font:700 20px/1 Pop;letter-spacing:.06em}
+</style></head>
+<body>
+<div class="top"></div><div class="shade"></div>
+<div class="dim" id="dim"></div>
+<div id="bars"></div>
+<img class="logo" src="logo.png">
+<div class="tag" id="tag">2026 WRAPPED</div>
+
+<div class="x" id="intro" data-t="0.15,3.0"><div class="a">Erica's</div><div class="b">2026</div><div class="c">WRAPPED <span class="e">🎧</span></div></div>
+
+<div class="x card red" style="--r:-3deg" data-t="3.05,5.4"><div class="num">3</div><div class="lab">competitions entered</div></div>
+<div class="x card yel" style="--r:2deg" data-t="5.45,7.6"><div class="num">1</div><div class="lab">gold medal <span class="e">🥇</span></div></div>
+
+<div class="x chip" data-t="7.75,9.1"><span>try #1… <span class="e">❌</span></span></div>
+<div class="x chip" data-t="9.15,10.7"><span>try again…</span></div>
+<div class="x" id="stamp" data-t="10.75,11.6" data-pop="1">UNLOCKED <span class="e">🔓</span></div>
+<div class="x card blk" style="--r:-2deg" data-t="7.65,11.6"><div class="num">0 → 1</div><div class="lab" style="color:#fff">bodyweight muscle-up</div></div>
+
+<div class="x card pnk" style="--r:2deg" data-t="11.65,14.0"><div class="num">2</div><div class="lab">new skills unlocked</div><div class="sub">pull-over · muscle-up</div></div>
+<div class="x" id="load" data-t="13.1,14.0">+1 loading… back lever <div class="bar"><b id="loadbar"></b></div></div>
+
+<div class="x card crm" style="--r:-2deg" data-t="14.05,16.4"><div class="num">2+</div><div class="lab">Korean oppas met <span class="e">🫣</span></div></div>
+
+<div class="x chip" data-t="16.45,17.1"><span><span class="e">🇭🇰</span> HONG KONG</span></div>
+<div class="x chip" data-t="17.1,17.8"><span><span class="e">🇨🇳</span> ZHUHAI</span></div>
+<div class="x chip" data-t="17.8,18.4"><span><span class="e">🇲🇴</span> MACAU</span></div>
+<div class="x chip" data-t="18.4,19.2"><span><span class="e">🇲🇾</span> KUALA LUMPUR</span></div>
+<div class="x card yel" style="--r:2deg" data-t="16.45,19.2"><div class="num">4</div><div class="lab">cities in 1 month</div></div>
+
+<div class="x chip" data-t="19.25,20.5"><span>JUN · she flew to Singapore <span class="e">✈️</span></span></div>
+<div class="x chip" data-t="20.5,21.8"><span>NOV · she hosted me in KL <span class="e">🏠</span></span></div>
+<div class="x card red" style="--r:-2deg;top:640px" data-t="19.25,21.8"><div class="num">1</div><div class="lab">client became family</div></div>
+
+<div class="x card pnk" style="--r:2deg" data-t="21.85,25.0"><div class="num m">TOO MANY</div><div class="lab">new friends to count</div><div class="sub">(from a self-confessed introvert <span class="e">🙈</span>)</div></div>
+
+<div class="x card yel" style="--r:-2deg" data-t="25.05,27.2"><div class="num">2</div><div class="lab">prizes won by pure luck <span class="e">🍀</span></div></div>
+
+<div class="x card red" style="--r:2deg" data-t="27.25,29.4"><div class="num">272</div><div class="lab">steps = leg day <span class="e">✅</span></div></div>
+
+<div class="x card blk genre" style="--r:-2deg" data-t="29.45,32.2"><div class="k">TOP GENRE</div><div class="g">Helping busy women get strong</div></div>
+
+<div class="x" id="zh" data-t="32.35,35.2"><div class="z">重新站稳，再往前走</div><div class="en">Find your feet. Keep going.</div></div>
+
+<div class="x" id="thx" data-t="35.4,39.4" data-hold="1">Thank you, 2026 <span class="e">🤍</span></div>
+<div class="x" id="ask" data-t="36.7,39.4" data-hold="1" data-pop="1">Your turn: what's your 2026 top number? <span class="e">👇</span></div>
+<div class="x" id="handle" data-t="37.2,39.4" data-hold="1">@ericachanxw</div>
+
+<script>
+window.DURATION = 39.4;
+const D = DURATION*1000;
+// story-style progress bars: one per stat screen
+const W = [[3.0,5.4],[5.4,7.6],[7.6,11.6],[11.6,14.0],[14.0,16.4],[16.4,19.2],[19.2,21.8],[21.8,25.0],[25.0,27.2],[27.2,29.4],[29.4,32.2],[32.2,35.2]];
+const bars = document.getElementById('bars');
+W.forEach(([s,e]) => {
+  const i = document.createElement('i'), b = document.createElement('b'); i.appendChild(b); bars.appendChild(i);
+  b.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}], {delay:s*1000, duration:(e-s)*1000, fill:'both'});
+});
+const fadeBetween = (el, s, e, inD, outD) => el.animate([{opacity:0,offset:0},{opacity:0,offset:s/39.4},{opacity:1,offset:(s+inD)/39.4},{opacity:1,offset:(e-outD)/39.4},{opacity:0,offset:e/39.4},{opacity:0,offset:1}], {duration:D, fill:'both'});
+fadeBetween(bars, 2.8, 35.3, .3, .2);
+fadeBetween(document.getElementById('tag'), 2.8, 35.3, .3, .2);
+fadeBetween(document.getElementById('dim'), 0, 3.0, .01, .25);
+document.getElementById('dim').animate([{opacity:0},{opacity:0,offset:.001},{opacity:1,offset:.002},{opacity:1,offset:2.75/39.4},{opacity:0,offset:3.0/39.4},{opacity:0,offset:32.2/39.4},{opacity:.3,offset:32.6/39.4},{opacity:.3}], {duration:D, fill:'both'});
+// each element: pop in, hold, quick out (unless data-hold)
+document.querySelectorAll('[data-t]').forEach(el => {
+  const [s,e] = el.dataset.t.split(',').map(Number);
+  const hold = el.dataset.hold, pop = el.dataset.pop;
+  const rot = getComputedStyle(el).getPropertyValue('--r').trim() || (el.id==='stamp' ? '-6deg' : el.id==='ask' ? '-2deg' : '0deg');
+  const inT = pop ? 'scale(1.6)' : 'translateY(26px) scale(.85)';
+  const k = [
+    {offset:0, opacity:0, transform:`${inT} rotate(${rot})`},
+    {offset:s/39.4, opacity:0, transform:`${inT} rotate(${rot})`},
+    {offset:(s+.22)/39.4, opacity:1, transform:`scale(1.04) rotate(${rot})`},
+    {offset:(s+.34)/39.4, opacity:1, transform:`scale(1) rotate(${rot})`},
+  ];
+  if (hold) k.push({offset:1, opacity:1, transform:`scale(1) rotate(${rot})`});
+  else k.push({offset:(e-.12)/39.4, opacity:1, transform:`scale(1) rotate(${rot})`},{offset:e/39.4, opacity:0, transform:`scale(.96) rotate(${rot})`},{offset:1, opacity:0, transform:`scale(.96) rotate(${rot})`});
+  el.animate(k, {duration:D, fill:'both'});
+});
+document.getElementById('loadbar').animate([{transform:'scaleX(0)'},{transform:'scaleX(0)',offset:13.2/39.4},{transform:'scaleX(.7)',offset:13.95/39.4},{transform:'scaleX(.7)'}], {duration:D, fill:'both'});
+</script>
+</body></html>
